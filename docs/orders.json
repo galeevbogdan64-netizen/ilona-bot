@@ -1,6 +1,30 @@
 {
- "updated": "2026-11-29T12:29:58.286734+00:00",
+ "updated": "2026-11-29T13:44:53.335253+00:00",
  "orders": [
+  {
+   "id": "1e8308f90b7a",
+   "title": "Добавить модуль онлайн-консультанта на сайт (Бюджет: 10 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5530928/dobavit-modul-onlayn-konsultanta-na-sayt.html",
+   "date": "2026-11-29T13:27:45+00:00",
+   "fit": 79,
+   "price": 9500,
+   "hours": 12,
+   "budget": "10 000 ₽",
+   "why": "Сайт / лендинг: совпало «wordpress, сайт». Бюджет клиента ~10 000 ₽"
+  },
+  {
+   "id": "a4286ab99569",
+   "title": "Маркетолог для продвижения сайта и приложения: привлечение пользователей и подписчиков (для всех)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5530925/marketolog-dlya-prodvijeniya-sayta-i-prilojeniya-privlechenie-polzovateley-i-podpischikov.html",
+   "date": "2026-11-29T13:27:41+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
   {
    "id": "af9607cd03a2",
    "title": "Логотип в семейный магазин (Бюджет: 2 000 ₽)",
@@ -2376,30 +2400,6 @@
    "hours": 12,
    "budget": "",
    "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "f96160f98a0b",
-   "title": "Продающая структура персонального сайта (для всех)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529757/prodayuschaya-struktura-personalnogo-sayta.html",
-   "date": "2026-11-18T14:17:23+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "39e98d5148b6",
-   "title": "Ведение соц сетей для сообщества психологов в г Краснодар",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529762/vedenie-sots-setey-dlya-soobschestva-psihologov-v-g-krasnodar-.html",
-   "date": "2026-11-18T15:17:45+00:00",
-   "fit": 67,
-   "price": 9000,
-   "hours": 6,
-   "budget": "",
-   "why": "Логотип / фирменный стиль: совпало «лого». Бюджет не указан — цена по ставке, ~6 ч"
   }
  ]
 }
