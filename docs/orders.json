@@ -1,6 +1,42 @@
 {
- "updated": "2026-11-29T17:26:17.052960+00:00",
+ "updated": "2026-11-29T18:22:01.436375+00:00",
  "orders": [
+  {
+   "id": "746637a53058",
+   "title": "Лендинг на Tilda (Бюджет: 5 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5530956/lending-na-tilda.html",
+   "date": "2026-11-29T17:57:44+00:00",
+   "fit": 97,
+   "price": 5000,
+   "hours": 12,
+   "budget": "5 000 ₽",
+   "why": "Сайт / лендинг: совпало «tilda, лендинг, сайт». Бюджет клиента ~5 000 ₽"
+  },
+  {
+   "id": "f748c540fc8b",
+   "title": "Видеоклип кавер ИИ (Бюджет: 200 000 ₽, для всех)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5530955/videoklip-kaver-ii.html",
+   "date": "2026-11-29T17:57:47+00:00",
+   "fit": 57,
+   "price": 190000,
+   "hours": 6,
+   "budget": "200 000 ₽",
+   "why": "Логотип / фирменный стиль: совпало «фирменный стиль». Бюджет клиента ~200 000 ₽"
+  },
+  {
+   "id": "f6c64e4ce6b8",
+   "title": "корректировка модуля MicrodataPro для opencart 2.0.3.1 (Бюджет: 3 500 ₽, для всех)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5530954/korrektirovka-modulya-microdatapro-dlya-opencart-2031.html",
+   "date": "2026-11-29T17:30:54+00:00",
+   "fit": 57,
+   "price": 3500,
+   "hours": 12,
+   "budget": "3 500 ₽",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~3 500 ₽"
+  },
   {
    "id": "86d8cc73eabb",
    "title": "Дизайн-макет сайта (UI/UX) в Figma для лендинга / корпоративного сайта",
@@ -2364,42 +2400,6 @@
    "hours": 12,
    "budget": "50 000 ₽",
    "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~50 000 ₽"
-  },
-  {
-   "id": "c4d9460dcffa",
-   "title": "Векторная отрисовка гор с фотографии для веб-сайтов и широкоформатной печати",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529800/vektornaya-otrisovka-gor-s-fotografii-dlya-veb-saytov-i-shirokoformatnoy-pechati.html",
-   "date": "2026-11-19T06:38:39+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "47bb200991b9",
-   "title": "Парсер youtube",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529773/parser-youtube.html",
-   "date": "2026-11-19T04:54:19+00:00",
-   "fit": 67,
-   "price": 12000,
-   "hours": 8,
-   "budget": "",
-   "why": "Парсер / автоматизация: совпало «парсер». Бюджет не указан — цена по ставке, ~8 ч"
-  },
-  {
-   "id": "45e53bb1073d",
-   "title": "надо сделать сайт для мебельной компании (Бюджет: 5 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529789/nado-sdelat-sayt-dlya-mebelnoy-kompanii.html",
-   "date": "2026-11-19T04:53:54+00:00",
-   "fit": 67,
-   "price": 5000,
-   "hours": 12,
-   "budget": "5 000 ₽",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~5 000 ₽"
   }
  ]
 }
