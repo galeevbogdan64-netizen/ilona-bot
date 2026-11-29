@@ -1,6 +1,18 @@
 {
- "updated": "2026-11-29T08:25:18.941172+00:00",
+ "updated": "2026-11-29T09:30:43.555385+00:00",
  "orders": [
+  {
+   "id": "c14258b26515",
+   "title": "Дизайн сайта (Бюджет: 100 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5530911/dizayn-sayta.html",
+   "date": "2026-11-29T09:13:01+00:00",
+   "fit": 67,
+   "price": 95000,
+   "hours": 12,
+   "budget": "100 000 ₽",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~100 000 ₽"
+  },
   {
    "id": "25a8bf2dd861",
    "title": "Создать логотип и прайс лист (Бюджет: 4 500 ₽)",
@@ -2383,18 +2395,6 @@
    "source": "FL.ru",
    "url": "https://www.fl.ru/projects/5529760/tehnicheskoe-seo-sayta-diagnostika-padeniya-trafika-i-vnedrenie-ispravleniy.html",
    "date": "2026-11-18T15:05:25+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "207869eac13b",
-   "title": "Создание сайта-визитки продуктового бренда",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529756/sozdanie-sayta-vizitki-produktovogo-brenda.html",
-   "date": "2026-11-18T14:20:50+00:00",
    "fit": 67,
    "price": 18000,
    "hours": 12,
