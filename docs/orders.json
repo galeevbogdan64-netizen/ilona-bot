@@ -1,6 +1,30 @@
 {
- "updated": "2026-11-29T07:00:42.905336+00:00",
+ "updated": "2026-11-29T08:25:18.941172+00:00",
  "orders": [
+  {
+   "id": "25a8bf2dd861",
+   "title": "Создать логотип и прайс лист (Бюджет: 4 500 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5530908/sozdat-logotip-i-prays-list-.html",
+   "date": "2026-11-29T08:24:03+00:00",
+   "fit": 89,
+   "price": 4500,
+   "hours": 6,
+   "budget": "4 500 ₽",
+   "why": "Логотип / фирменный стиль: совпало «лого, логотип». Бюджет клиента ~4 500 ₽"
+  },
+  {
+   "id": "b28a6c8daace",
+   "title": "① Доработка ПО: смена условия начисления бонуса (просмотр → клик) (Бюджет: 10 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5530897/-dorabotka-po-smena-usloviya-nachisleniya-bonusa-prosmotr--klik.html",
+   "date": "2026-11-29T07:00:39+00:00",
+   "fit": 69,
+   "price": 9500,
+   "hours": 40,
+   "budget": "10 000 ₽",
+   "why": "Приложение: совпало «android, приложение». Бюджет клиента ~10 000 ₽"
+  },
   {
    "id": "4911afd37651",
    "title": "Контекст по сайту парфюмерии",
@@ -2376,30 +2400,6 @@
    "hours": 12,
    "budget": "",
    "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "52fdd3a3c990",
-   "title": "Внести корректировки в уже существующий сайт (tilda) (Бюджет: 10 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529753/vnesti-korrektirovki-v-uje-suschestvuyuschiy-sayt-tilda.html",
-   "date": "2026-11-18T13:47:21+00:00",
-   "fit": 89,
-   "price": 9500,
-   "hours": 12,
-   "budget": "10 000 ₽",
-   "why": "Сайт / лендинг: совпало «tilda, сайт». Бюджет клиента ~10 000 ₽"
-  },
-  {
-   "id": "b7a388fc9564",
-   "title": "Разработка E-commerce Telegram-бота с административной панелью (Бюджет: 20 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529751/razrabotka-e-commerce-telegram-bota-s-administrativnoy-panelyu.html",
-   "date": "2026-11-18T13:22:49+00:00",
-   "fit": 67,
-   "price": 19000,
-   "hours": 14,
-   "budget": "20 000 ₽",
-   "why": "Telegram-бот: совпало «telegram-бот». Бюджет клиента ~20 000 ₽"
   }
  ]
 }
