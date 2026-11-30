@@ -1,6 +1,54 @@
 {
- "updated": "2026-11-30T06:04:48.775274+00:00",
+ "updated": "2026-11-30T07:59:48.379053+00:00",
  "orders": [
+  {
+   "id": "ebb094f0ebec",
+   "title": "Требуется разработать мобильное приложение для Android.",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5530969/trebuetsya-razrabotat-mobilnoe-prilojenie-dlya-android.html",
+   "date": "2026-11-29T20:27:31+00:00",
+   "fit": 97,
+   "price": 60000,
+   "hours": 40,
+   "budget": "",
+   "why": "Приложение: совпало «android, мобильн, приложение». Бюджет не указан — цена по ставке, ~40 ч"
+  },
+  {
+   "id": "3a272088bead",
+   "title": "Фасовки на сайте",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5530995/fasovki-na-sayte.html",
+   "date": "2026-11-30T06:25:03+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "88e38d160502",
+   "title": "ТЗ на сайт: адаптивный сайт с формой заявок, CMS, хостингом и инструкцией.",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5530974/tz-na-sayt-adaptivnyiy-sayt-s-formoy-zayavok-cms-hostingom-i-instruktsiey.html",
+   "date": "2026-11-30T06:16:42+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "da5f422364b0",
+   "title": "Фотогенерация дизель-генераторных установок в нейросетях и ретушь, 9 сюжетов × 2–3 варианта",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5530987/fotogeneratsiya-dizel-generatornyih-ustanovok-v-neyrosetyah-i-retush-9-syujetov--23-varianta.html",
+   "date": "2026-11-30T06:16:59+00:00",
+   "fit": 57,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
   {
    "id": "57b508a256cc",
    "title": "Дизайн сайта на тематику подписание контракта",
@@ -2352,54 +2400,6 @@
    "hours": 12,
    "budget": "",
    "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "08ac16fe9b97",
-   "title": "Оставить отличный отзыв интернет-магазину. (Бюджет: 60 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529817/ostavit-otlichnyiy-otzyiv-internet-magazinu.html",
-   "date": "2026-11-19T09:37:02+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «интернет-магазин». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "18016587ccd8",
-   "title": "Разработать название (нейминг)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529815/razrabotat-nazvanie-neyming-.html",
-   "date": "2026-11-19T08:57:16+00:00",
-   "fit": 57,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "ac533fd46a01",
-   "title": "Разработка PWA-приложения",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529811/razrabotka-pwa-prilojeniya.html",
-   "date": "2026-11-19T07:32:45+00:00",
-   "fit": 79,
-   "price": 60000,
-   "hours": 40,
-   "budget": "",
-   "why": "Приложение: совпало «pwa, приложение». Бюджет не указан — цена по ставке, ~40 ч"
-  },
-  {
-   "id": "40fa0b3155f4",
-   "title": "РАЗРАБОТКА ФИРМЕННОГО СТИЛЯ (БРЕНДБУК) И ГАЙДЛАЙНА",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529810/razrabotka-firmennogo-stilya-brendbuk-i-gaydlayna.html",
-   "date": "2026-11-19T07:32:41+00:00",
-   "fit": 67,
-   "price": 9000,
-   "hours": 6,
-   "budget": "",
-   "why": "Логотип / фирменный стиль: совпало «брендбук». Бюджет не указан — цена по ставке, ~6 ч"
   }
  ]
 }
