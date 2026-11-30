@@ -1,6 +1,42 @@
 {
- "updated": "2026-11-30T10:52:15.969935+00:00",
+ "updated": "2026-11-30T11:54:25.504860+00:00",
  "orders": [
+  {
+   "id": "00336f762f99",
+   "title": "Верстка книги в InDesign по шаблонам издательства",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531042/verstka-knigi-v-indesign-po-shablonam-izdatelstva.html",
+   "date": "2026-11-30T11:51:38+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «верстк». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "35bcdda3135d",
+   "title": "UGC-ролик «реакция + телефон» для мобильного приложения (ИИ-стилист) (Бюджет: 8 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531034/ugc-rolik-reaktsiya--telefon-dlya-mobilnogo-prilojeniya-ii-stilist.html",
+   "date": "2026-11-30T11:04:00+00:00",
+   "fit": 67,
+   "price": 7500,
+   "hours": 40,
+   "budget": "8 000 ₽",
+   "why": "Приложение: совпало «мобильн». Бюджет клиента ~8 000 ₽"
+  },
+  {
+   "id": "80dae0dc53ae",
+   "title": "Дизайн страницы 3-4 блока с опорой на имеющийся стиль",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531039/dizayn-stranitsyi-3-4-bloka-s-oporoy-na-imeyuschiysya-stil.html",
+   "date": "2026-11-30T11:27:32+00:00",
+   "fit": 57,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
   {
    "id": "b8ca8b56dc67",
    "title": "Python-разработчик (FastAPI): доработать и задеплоить ИИ-бота для Авито",
@@ -2364,42 +2400,6 @@
    "hours": 12,
    "budget": "",
    "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "0ffd7c924921",
-   "title": "Парсинг площадки (5-6 конкурентов) + сравнение с базой Bazon + ИИ-аналитика (под ключ)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529861/parsing-ploschadki-5-6-konkurentov--sravnenie-s-bazoy-bazon--ii-analitika-pod-klyuch.html",
-   "date": "2026-11-19T15:36:11+00:00",
-   "fit": 67,
-   "price": 12000,
-   "hours": 8,
-   "budget": "",
-   "why": "Парсер / автоматизация: совпало «парсинг». Бюджет не указан — цена по ставке, ~8 ч"
-  },
-  {
-   "id": "5ee5659f47a8",
-   "title": "парсинг в csv каталога сайта",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529855/parsing-v-csv-kataloga-sayta.html",
-   "date": "2026-11-19T14:36:44+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "308d2c8420ec",
-   "title": "Установка Open WebUI + подключение DeepSeek API + импорт истории чатов (Бюджет: 3 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529850/ustanovka-open-webui--podklyuchenie-deepseek-api--import-istorii-chatov.html",
-   "date": "2026-11-19T14:14:19+00:00",
-   "fit": 67,
-   "price": 3000,
-   "hours": 8,
-   "budget": "3 000 ₽",
-   "why": "Парсер / автоматизация: совпало «api». Бюджет клиента ~3 000 ₽"
   }
  ]
 }
