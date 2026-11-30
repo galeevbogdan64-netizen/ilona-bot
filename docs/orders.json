@@ -1,6 +1,18 @@
 {
- "updated": "2026-11-30T20:15:08.950533+00:00",
+ "updated": "2026-11-30T21:07:47.171834+00:00",
  "orders": [
+  {
+   "id": "148335c647db",
+   "title": "Настроить AI-помощника для Я.Почты с управлением через готового бота в мессенджере MAX (на базе n8n)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531092/nastroit-ai-pomoschnika-dlya-yapochtyi-s-upravleniem-cherez-gotovogo-bota-v-messendjere-max-na-baze-n8n.html",
+   "date": "2026-11-30T20:24:25+00:00",
+   "fit": 97,
+   "price": 12000,
+   "hours": 8,
+   "budget": "",
+   "why": "Парсер / автоматизация: совпало «api, n8n, автоматизац, интеграц». Бюджет не указан — цена по ставке, ~8 ч"
+  },
   {
    "id": "3b0aa929761f",
    "title": "Интернет-магазин мороженого на Tilda по готовому прототипу и ТЗ",
@@ -2388,18 +2400,6 @@
    "hours": 12,
    "budget": "",
    "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "d21af6930991",
-   "title": "лендинг для продвижения услуг по строительству каркасных домов",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529927/lending-dlya-prodvijeniya-uslug-po-stroitelstvu-karkasnyih-domov.html",
-   "date": "2026-11-20T08:16:08+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «лендинг». Бюджет не указан — цена по ставке, ~12 ч"
   }
  ]
 }
