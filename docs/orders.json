@@ -1,6 +1,66 @@
 {
- "updated": "2026-11-30T14:40:09.613834+00:00",
+ "updated": "2026-11-30T15:44:30.273933+00:00",
  "orders": [
+  {
+   "id": "da6f5e034e4c",
+   "title": "Ищем менеджеров по продажам подписок (для всех)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531056/ischem-menedjerov-po-prodajam-podpisok.html",
+   "date": "2026-11-30T13:50:49+00:00",
+   "fit": 69,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «интернет-магазин, сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "adf0ea3c3601",
+   "title": "Создание сайта визитки",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531068/sozdanie-sayta-vizitki-.html",
+   "date": "2026-11-30T15:34:03+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "294104953df4",
+   "title": "Создание сайта на Тильде в короткие срониц. (Бюджет: 10 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531059/sozdanie-sayta-na-tilde-v-korotkie-sronits.html",
+   "date": "2026-11-30T14:17:05+00:00",
+   "fit": 67,
+   "price": 9500,
+   "hours": 12,
+   "budget": "10 000 ₽",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~10 000 ₽"
+  },
+  {
+   "id": "005d8071e39d",
+   "title": "Создание сайта (интернет магазина) (Бюджет: 10 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531055/sozdanie-sayta-internet-magazina.html",
+   "date": "2026-11-30T13:39:56+00:00",
+   "fit": 67,
+   "price": 9500,
+   "hours": 12,
+   "budget": "10 000 ₽",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~10 000 ₽"
+  },
+  {
+   "id": "17153221404c",
+   "title": "GEO-продвижение сайта требуется. Недорого",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531053/geo-prodvijenie-sayta-trebuetsya-nedorogo.html",
+   "date": "2026-11-30T13:30:48+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
   {
    "id": "f4df56c4a0ec",
    "title": "Разработка голосового ИИ-бота с клонированием голоса и интеграцией в облачную АТС (под ключ)",
@@ -2340,66 +2400,6 @@
    "hours": 12,
    "budget": "",
    "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "c60a48724e97",
-   "title": "Размещение мобильного приложения в App Store (Бюджет: 10 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529887/razmeschenie-mobilnogo-prilojeniya-v-app-store.html",
-   "date": "2026-11-20T06:07:04+00:00",
-   "fit": 67,
-   "price": 9500,
-   "hours": 40,
-   "budget": "10 000 ₽",
-   "why": "Приложение: совпало «мобильн». Бюджет клиента ~10 000 ₽"
-  },
-  {
-   "id": "8779895c1347",
-   "title": "Требуется собрать базы досок объявлений форумов и разных площадок для бесплатной рекламы (для всех)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529932/-trebuetsya-sobrat-bazyi-dosok-obyyavleniy-forumov-i-raznyih-ploschadok-dlya-besplatnoy-reklamyi-.html",
-   "date": "2026-11-20T09:17:58+00:00",
-   "fit": 57,
-   "price": 12000,
-   "hours": 8,
-   "budget": "",
-   "why": "Парсер / автоматизация: совпало «google таблиц». Бюджет не указан — цена по ставке, ~8 ч"
-  },
-  {
-   "id": "dcb71025ae1d",
-   "title": "Обзвон номеров, оператор call-центра, на проект (Бюджет: 15 000 ₽, для всех)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5427665/obzvon-nomerov-operator-call-tsentra-na-proekt.html",
-   "date": "2026-11-20T07:05:18+00:00",
-   "fit": 57,
-   "price": 14000,
-   "hours": 8,
-   "budget": "15 000 ₽",
-   "why": "Парсер / автоматизация: совпало «скрипт». Бюджет клиента ~15 000 ₽"
-  },
-  {
-   "id": "375962c1cd4f",
-   "title": "Миграция сайта с Joomla 1.5 на WordPress (сохранение SEO) + настройка PHP (Бюджет: 15 000 ₽, для всех)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529903/migratsiya-sayta-s-joomla-15-na-wordpress-sohranenie-seo--nastroyka-php.html",
-   "date": "2026-11-20T04:58:46+00:00",
-   "fit": 89,
-   "price": 14000,
-   "hours": 12,
-   "budget": "15 000 ₽",
-   "why": "Сайт / лендинг: совпало «wordpress, сайт». Бюджет клиента ~15 000 ₽"
-  },
-  {
-   "id": "8247e0edd4bb",
-   "title": "Редизайн инетрнет магазина телевизоров (Бюджет: 15 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529901/redizayn-inetrnet-magazina-televizorov.html",
-   "date": "2026-11-20T04:55:18+00:00",
-   "fit": 69,
-   "price": 14000,
-   "hours": 6,
-   "budget": "15 000 ₽",
-   "why": "Логотип / фирменный стиль: совпало «лого, логотип». Бюджет клиента ~15 000 ₽"
   }
  ]
 }
