@@ -1,6 +1,42 @@
 {
- "updated": "2026-11-30T19:05:16.809280+00:00",
+ "updated": "2026-11-30T20:15:08.950533+00:00",
  "orders": [
+  {
+   "id": "3b0aa929761f",
+   "title": "Интернет-магазин мороженого на Tilda по готовому прототипу и ТЗ",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531084/internet-magazin-morojenogo-na-tilda-po-gotovomu-prototipu-i-tz.html",
+   "date": "2026-11-30T18:39:23+00:00",
+   "fit": 97,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «html, tilda, интернет-магазин». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "ad7073b45b24",
+   "title": "Реверс-инжиниринг встроенного устройства (Embedded Android 11, ARM, Linux)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531079/revers-injiniring-vstroennogo-ustroystva-embedded-android-11-arm-linux.html",
+   "date": "2026-11-30T17:08:13+00:00",
+   "fit": 67,
+   "price": 60000,
+   "hours": 40,
+   "budget": "",
+   "why": "Приложение: совпало «android». Бюджет не указан — цена по ставке, ~40 ч"
+  },
+  {
+   "id": "cf543cf1d747",
+   "title": "Разработка сайта БФ : Astro/Next.js + headless CMS, эквайринг (ЮKassa/CloudPayments), 152-ФЗ (для всех)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531083/razrabotka-sayta-bf--astro-nextjs--headless-cms-ekvayring-yukassa-cloudpayments-152-fz.html",
+   "date": "2026-11-30T18:40:22+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
   {
    "id": "e94e540f1eeb",
    "title": "Настройка формы обратной связи + AMOCRM",
@@ -2364,42 +2400,6 @@
    "hours": 12,
    "budget": "",
    "why": "Сайт / лендинг: совпало «лендинг». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "a590016d3e71",
-   "title": "Сделать видео Инструкцию (снять видеоскрины с сайта +ИИ+ Видеоредактор вручную) (Бюджет: 3 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529926/sdelat-video-instruktsiyu-snyat-videoskrinyi-s-sayta-ii-videoredaktor-vruchnuyu.html",
-   "date": "2026-11-20T08:06:36+00:00",
-   "fit": 67,
-   "price": 3000,
-   "hours": 12,
-   "budget": "3 000 ₽",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~3 000 ₽"
-  },
-  {
-   "id": "ef55c0c9328a",
-   "title": "Автоматизация уровней резервуаров (Бюджет: 50 000 ₽, для всех)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529925/avtomatizatsiya-urovney-rezervuarov.html",
-   "date": "2026-11-20T07:50:38+00:00",
-   "fit": 67,
-   "price": 47500,
-   "hours": 8,
-   "budget": "50 000 ₽",
-   "why": "Парсер / автоматизация: совпало «автоматизац». Бюджет клиента ~50 000 ₽"
-  },
-  {
-   "id": "f6d06d4724ed",
-   "title": "Создать сайт по прототипу с красивым дизайном (Бюджет: 15 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529923/sozdat-sayt-po-prototipu-s-krasivyim-dizaynom.html",
-   "date": "2026-11-20T07:37:02+00:00",
-   "fit": 67,
-   "price": 14000,
-   "hours": 12,
-   "budget": "15 000 ₽",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~15 000 ₽"
   }
  ]
 }
