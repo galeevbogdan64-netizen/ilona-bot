@@ -1,6 +1,54 @@
 {
- "updated": "2026-11-30T11:54:25.504860+00:00",
+ "updated": "2026-11-30T13:01:41.752107+00:00",
  "orders": [
+  {
+   "id": "f4df56c4a0ec",
+   "title": "Разработка голосового ИИ-бота с клонированием голоса и интеграцией в облачную АТС (под ключ)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531050/razrabotka-golosovogo-ii-bota-s-klonirovaniem-golosa-i-integratsiey-v-oblachnuyu-ats-pod-klyuch.html",
+   "date": "2026-11-30T12:49:15+00:00",
+   "fit": 67,
+   "price": 12000,
+   "hours": 8,
+   "budget": "",
+   "why": "Парсер / автоматизация: совпало «интеграц». Бюджет не указан — цена по ставке, ~8 ч"
+  },
+  {
+   "id": "f5567b570595",
+   "title": "Съёмка видео с артикуляционной гимнастикой языка для логопеда (детский) (Бюджет: 10 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531045/symka-video-s-artikulyatsionnoy-gimnastikoy-yazyika-dlya-logopeda-detskiy.html",
+   "date": "2026-11-30T11:59:33+00:00",
+   "fit": 67,
+   "price": 9500,
+   "hours": 6,
+   "budget": "10 000 ₽",
+   "why": "Логотип / фирменный стиль: совпало «лого». Бюджет клиента ~10 000 ₽"
+  },
+  {
+   "id": "753e87bcd09a",
+   "title": "Написать и опубликовать статью с упоминанием SaaS-сервиса на своём канале (Дзен/vc.ru/Пикабу/Хабр)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531049/napisat-i-opublikovat-statyu-s-upominaniem-saas-servisa-na-svom-kanale-dzen-vcru-pikabu-habr.html",
+   "date": "2026-11-30T12:49:01+00:00",
+   "fit": 57,
+   "price": 9000,
+   "hours": 6,
+   "budget": "",
+   "why": "Логотип / фирменный стиль: совпало «лого». Бюджет не указан — цена по ставке, ~6 ч"
+  },
+  {
+   "id": "5966eb28d633",
+   "title": "Таргетолог / специалист по продвижению вебинаров",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531046/targetolog---spetsialist-po-prodvijeniyu-vebinarov.html",
+   "date": "2026-11-30T12:30:32+00:00",
+   "fit": 57,
+   "price": 9000,
+   "hours": 6,
+   "budget": "",
+   "why": "Логотип / фирменный стиль: совпало «лого». Бюджет не указан — цена по ставке, ~6 ч"
+  },
   {
    "id": "00336f762f99",
    "title": "Верстка книги в InDesign по шаблонам издательства",
@@ -2352,54 +2400,6 @@
    "hours": 6,
    "budget": "15 000 ₽",
    "why": "Логотип / фирменный стиль: совпало «лого, логотип». Бюджет клиента ~15 000 ₽"
-  },
-  {
-   "id": "095873e78382",
-   "title": "Разработка ИИ-сист анализа проектной документации и расчёта стоимости материалов по ценам ЭТМ",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529906/razrabotka-ii-sist-analiza-proektnoy-dokumentatsii-i-raschta-stoimosti-materialov-po-tsenam-etm.html",
-   "date": "2026-11-20T04:55:06+00:00",
-   "fit": 57,
-   "price": 12000,
-   "hours": 8,
-   "budget": "",
-   "why": "Парсер / автоматизация: совпало «автоматизац». Бюджет не указан — цена по ставке, ~8 ч"
-  },
-  {
-   "id": "43520d238495",
-   "title": "Редизайн и модернизация главной страницы",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529899/redizayn-i-modernizatsiya-glavnoy-stranitsyi-.html",
-   "date": "2026-11-20T04:54:17+00:00",
-   "fit": 57,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "20fa7063c18d",
-   "title": "Разработка чат-ботов",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529867/razrabotka-chat-botov.html",
-   "date": "2026-11-19T19:15:13+00:00",
-   "fit": 67,
-   "price": 21000,
-   "hours": 14,
-   "budget": "",
-   "why": "Telegram-бот: совпало «чат-бот». Бюджет не указан — цена по ставке, ~14 ч"
-  },
-  {
-   "id": "908f372e7afa",
-   "title": "Оформить группу VK с нуля, наполнить всем необходимым.",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529871/oformit-gruppu-vk-s-nulya-napolnit-vsem-neobhodimyim.html",
-   "date": "2026-11-19T19:13:59+00:00",
-   "fit": 57,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
   }
  ]
 }
