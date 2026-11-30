@@ -1,6 +1,54 @@
 {
- "updated": "2026-11-30T09:30:57.983179+00:00",
+ "updated": "2026-11-30T10:52:15.969935+00:00",
  "orders": [
+  {
+   "id": "b8ca8b56dc67",
+   "title": "Python-разработчик (FastAPI): доработать и задеплоить ИИ-бота для Авито",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531030/python-razrabotchik-fastapi-dorabotat-i-zadeploit-ii-bota-dlya-avito.html",
+   "date": "2026-11-30T10:33:01+00:00",
+   "fit": 89,
+   "price": 12000,
+   "hours": 8,
+   "budget": "",
+   "why": "Парсер / автоматизация: совпало «api, python». Бюджет не указан — цена по ставке, ~8 ч"
+  },
+  {
+   "id": "a3d9ca00639c",
+   "title": "Устранить причину отправки вирусных сообщений с моего сайта",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531012/ustranit-prichinu-otpravki-virusnyih-soobscheniy-s-moego-sayta.html",
+   "date": "2026-11-30T09:03:56+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "f0af4834b065",
+   "title": "Найти клиентов для SEO и маркетинга",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531020/nayti-klientov-dlya-seo-i-marketinga.html",
+   "date": "2026-11-30T09:51:07+00:00",
+   "fit": 57,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "26b05a76e976",
+   "title": "Доработать дизайн AI-сервиса в Figma",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531004/dorabotat-dizayn-ai-servisa-v-figma-.html",
+   "date": "2026-11-30T08:01:00+00:00",
+   "fit": 57,
+   "price": 12000,
+   "hours": 8,
+   "budget": "",
+   "why": "Парсер / автоматизация: совпало «api». Бюджет не указан — цена по ставке, ~8 ч"
+  },
   {
    "id": "ebb094f0ebec",
    "title": "Требуется разработать мобильное приложение для Android.",
@@ -2352,54 +2400,6 @@
    "hours": 8,
    "budget": "3 000 ₽",
    "why": "Парсер / автоматизация: совпало «api». Бюджет клиента ~3 000 ₽"
-  },
-  {
-   "id": "c1519cedbd73",
-   "title": "Отрисовать макеты сайта в фигме",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529862/otrisovat-maketyi-sayta-v-figme.html",
-   "date": "2026-11-19T15:38:16+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "476e48dc89ad",
-   "title": "Разработка простого веб-сайта (личный кабинет) с подпиской $4, 4-уровневой партнеркой и оплатой USDT",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529841/razrabotka-prostogo-veb-sayta-lichnyiy-kabinet-s-podpiskoy-4-4-urovnevoy-partnerkoy-i-oplatoy-usdt.html",
-   "date": "2026-11-19T13:09:03+00:00",
-   "fit": 69,
-   "price": 12000,
-   "hours": 8,
-   "budget": "",
-   "why": "Парсер / автоматизация: совпало «api, python». Бюджет не указан — цена по ставке, ~8 ч"
-  },
-  {
-   "id": "88aba02e552e",
-   "title": "Звонки собственникам квартир в Москве — удалённо, оплата каждый день! (Бюджет: 70 000 ₽, для всех)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529712/zvonki-sobstvennikam-kvartir-v-moskve--udalnno-oplata-kajdyiy-den.html",
-   "date": "2026-11-19T13:03:42+00:00",
-   "fit": 57,
-   "price": 66500,
-   "hours": 8,
-   "budget": "70 000 ₽",
-   "why": "Парсер / автоматизация: совпало «скрипт». Бюджет клиента ~70 000 ₽"
-  },
-  {
-   "id": "6f5603b4d57c",
-   "title": "На нашем сайте на тильде нужно сделать две посадочные страницы",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529831/na-nashem-sayte-na-tilde-nujno-sdelat-dve-posadochnyie-stranitsyi.html",
-   "date": "2026-11-19T12:15:31+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
   }
  ]
 }
