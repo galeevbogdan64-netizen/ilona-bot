@@ -1,6 +1,18 @@
 {
- "updated": "2026-11-30T21:07:47.171834+00:00",
+ "updated": "2026-11-30T22:24:37.229070+00:00",
  "orders": [
+  {
+   "id": "b6d542a8a3c2",
+   "title": "Консультация Senior DevOps / сетевого инженера (Бюджет: 8 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531094/konsultatsiya-senior-devops---setevogo-injenera.html",
+   "date": "2026-11-30T21:13:55+00:00",
+   "fit": 69,
+   "price": 7500,
+   "hours": 14,
+   "budget": "8 000 ₽",
+   "why": "Telegram-бот: совпало «mini app, telegram-бот». Бюджет клиента ~8 000 ₽"
+  },
   {
    "id": "148335c647db",
    "title": "Настроить AI-помощника для Я.Почты с управлением через готового бота в мессенджере MAX (на базе n8n)",
@@ -2383,18 +2395,6 @@
    "source": "FL.ru",
    "url": "https://www.fl.ru/projects/5529933/parsing-sayta-.html",
    "date": "2026-11-20T09:19:17+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "606ce7958096",
-   "title": "Сайт для отеля",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529930/sayt-dlya-otelya.html",
-   "date": "2026-11-20T09:16:43+00:00",
    "fit": 67,
    "price": 18000,
    "hours": 12,
