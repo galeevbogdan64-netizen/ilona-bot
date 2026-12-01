@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-01T16:48:33.519810+00:00",
+ "updated": "2026-12-01T18:49:55.156616+00:00",
  "orders": [
+  {
+   "id": "c058c3bfbb83",
+   "title": "Услуги продвижения сайтов в поисковых системах (SEO)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531170/uslugi-prodvijeniya-saytov-v-poiskovyih-sistemah-seo.html",
+   "date": "2026-12-01T15:00:12+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "1a4f304f9f63",
+   "title": "SEO продвижение сайта",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531168/seo-prodvijenie-sayta.html",
+   "date": "2026-12-01T14:59:35+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "b94d89e3bf0e",
+   "title": "сгенерировать рендеры проектов домов с помощью ИИ",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531181/sgenerirovat-renderyi-proektov-domov-s-pomoschyu-ii.html",
+   "date": "2026-12-01T18:03:18+00:00",
+   "fit": 57,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
   {
    "id": "626b9118c051",
    "title": "Создать админ панель для сайта HTML",
@@ -2359,42 +2395,6 @@
    "source": "FL.ru",
    "url": "https://www.fl.ru/projects/5530003/rabota-s-saytom-taptop.html",
    "date": "2026-11-21T06:14:49+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "132657532a1f",
-   "title": "Сайт для продажи аккаунтов и игровых валют",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530013/sayt-dlya-prodaji-akkauntov-i-igrovyih-valyut.html",
-   "date": "2026-11-21T06:05:11+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "39bde41321df",
-   "title": "Доработка сайта на Wordpress",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529970/dorabotka-sayta-na-wordpress.html",
-   "date": "2026-11-20T14:00:02+00:00",
-   "fit": 89,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «wordpress, сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "da85dc62656e",
-   "title": "Ищу специалиста для SEO оптимизации сайта",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529982/ischu-spetsialista-dlya-seo-optimizatsii-sayta-.html",
-   "date": "2026-11-20T15:26:25+00:00",
    "fit": 67,
    "price": 18000,
    "hours": 12,
