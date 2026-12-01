@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-01T07:06:53.528573+00:00",
+ "updated": "2026-12-01T10:00:48.786091+00:00",
  "orders": [
+  {
+   "id": "c3acc1e203c6",
+   "title": "Найти причины падения поискового трафика (Бюджет: 3 500 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531121/nayti-prichinyi-padeniya-poiskovogo-trafika.html",
+   "date": "2026-12-01T08:37:28+00:00",
+   "fit": 57,
+   "price": 3500,
+   "hours": 12,
+   "budget": "3 500 ₽",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~3 500 ₽"
+  },
   {
    "id": "8f67fefbbbcc",
    "title": "Оптимизировать фильтр на вордпресс",
@@ -2388,18 +2400,6 @@
    "hours": 8,
    "budget": "18 000 ₽",
    "why": "Парсер / автоматизация: совпало «скрипт». Бюджет клиента ~18 000 ₽"
-  },
-  {
-   "id": "218d60836599",
-   "title": "Нужен консольный торговый бот на Python (без графического интерфейса)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529898/nujen-konsolnyiy-torgovyiy-bot-na-python-bez-graficheskogo-interfeysa-.html",
-   "date": "2026-11-20T06:10:37+00:00",
-   "fit": 79,
-   "price": 12000,
-   "hours": 8,
-   "budget": "",
-   "why": "Парсер / автоматизация: совпало «api, python». Бюджет не указан — цена по ставке, ~8 ч"
   }
  ]
 }
