@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-01T12:32:56.687322+00:00",
+ "updated": "2026-12-01T14:45:42.411044+00:00",
  "orders": [
+  {
+   "id": "626b9118c051",
+   "title": "Создать админ панель для сайта HTML",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531157/sozdat-admin-panel-dlya-sayta-html.html",
+   "date": "2026-12-01T13:27:56+00:00",
+   "fit": 89,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «html, сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "abece6e37325",
+   "title": "Настройка продвижения (Яндекс.Директ + базовое SEO) для 2 сайтов — инженерные системы и оборудование",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531166/nastroyka-prodvijeniya-yandeksdirekt--bazovoe-seo-dlya-2-saytov--injenernyie-sistemyi-i-oborudovanie.html",
+   "date": "2026-12-01T14:34:05+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "181f66963b03",
+   "title": "Нужен Парсинг контактов ЛПР строительных организация B2B сегмента",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531153/nujen-parsing-kontaktov-lpr-stroitelnyih-organizatsiya-b2b-segmenta-.html",
+   "date": "2026-12-01T12:49:44+00:00",
+   "fit": 67,
+   "price": 12000,
+   "hours": 8,
+   "budget": "",
+   "why": "Парсер / автоматизация: совпало «парсинг». Бюджет не указан — цена по ставке, ~8 ч"
+  },
+  {
+   "id": "f256d4aae1f4",
+   "title": "ИИ консультант на сайт Bitrix на базе Алиса AI для бизнеса (Yandex AI-studio)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531124/ii-konsultant-na-sayt-bitrix-na-baze-alisa-ai-dlya-biznesa-yandex-ai-studio.html",
+   "date": "2026-12-01T09:37:25+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "7ccc4bf150ad",
+   "title": "TG Bot - AI Поиск запчастей (Бюджет: 10 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531156/tg-bot---ai-poisk-zapchastey.html",
+   "date": "2026-12-01T13:16:35+00:00",
+   "fit": 57,
+   "price": 9500,
+   "hours": 14,
+   "budget": "10 000 ₽",
+   "why": "Telegram-бот: совпало «telegram-бот». Бюджет клиента ~10 000 ₽"
+  },
   {
    "id": "c3acc1e203c6",
    "title": "Найти причины падения поискового трафика (Бюджет: 3 500 ₽)",
@@ -2340,66 +2400,6 @@
    "hours": 12,
    "budget": "",
    "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "5682759b06c4",
-   "title": "Верстка книги для ridero",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529969/verstka-knigi-dlya-ridero-.html",
-   "date": "2026-11-20T13:57:26+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «верстк». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "96e7537f982c",
-   "title": "Дизайн 3 акционных баннеров для интернет-магазина (для всех)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529965/dizayn-3-aktsionnyih-bannerov-dlya-internet-magazina.html",
-   "date": "2026-11-20T13:29:53+00:00",
-   "fit": 79,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «интернет-магазин, сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "7336ea6d443b",
-   "title": "Создание приложения для подсчета очков в снукере",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529958/sozdanie-prilojeniya-dlya-podscheta-ochkov-v-snukere.html",
-   "date": "2026-11-20T11:48:53+00:00",
-   "fit": 69,
-   "price": 60000,
-   "hours": 40,
-   "budget": "",
-   "why": "Приложение: совпало «ios, приложение». Бюджет не указан — цена по ставке, ~40 ч"
-  },
-  {
-   "id": "99a50a20b104",
-   "title": "Информационный сайт на Wordpress",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529945/informatsionnyiy-sayt-na-wordpress.html",
-   "date": "2026-11-20T10:32:48+00:00",
-   "fit": 89,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «wordpress, сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "beb476d59797",
-   "title": "Обзвон клиентской базы (Бюджет: 18 000 ₽, для всех)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529905/obzvon-klientskoy-bazyi.html",
-   "date": "2026-11-20T02:27:52+00:00",
-   "fit": 57,
-   "price": 17000,
-   "hours": 8,
-   "budget": "18 000 ₽",
-   "why": "Парсер / автоматизация: совпало «скрипт». Бюджет клиента ~18 000 ₽"
   }
  ]
 }
