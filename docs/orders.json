@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-02T04:58:49.026814+00:00",
+ "updated": "2026-12-02T07:14:09.923681+00:00",
  "orders": [
+  {
+   "id": "12bbd374bafb",
+   "title": "Верстка сайта производителя ДГУ: подбор и генерация фото, работа с нашими видео",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531203/verstka-sayta-proizvoditelya-dgu-podbor-i-generatsiya-foto-rabota-s-nashimi-video.html",
+   "date": "2026-12-02T06:03:34+00:00",
+   "fit": 89,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «верстк, сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "98805a98c179",
+   "title": "Нужно создать сайт с нуля с форумом внутри сайта (Бюджет: 20 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531209/nujno-sozdat-sayt-s-nulya-s-forumom-vnutri-sayta.html",
+   "date": "2026-12-02T06:04:46+00:00",
+   "fit": 67,
+   "price": 19000,
+   "hours": 12,
+   "budget": "20 000 ₽",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~20 000 ₽"
+  },
   {
    "id": "0ae67fda3993",
    "title": "GEO+SEO: вывести сайт агентства в ответы нейросетей (Алиса, ChatGPT) - нужен план и цена",
@@ -2376,30 +2400,6 @@
    "hours": 6,
    "budget": "",
    "why": "Логотип / фирменный стиль: совпало «лого, логотип». Бюджет не указан — цена по ставке, ~6 ч"
-  },
-  {
-   "id": "8600354d45ba",
-   "title": "Разработка умного AI-менеджера продаж для Авито (интеграция API) (Бюджет: 80 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530009/razrabotka-umnogo-ai-menedjera-prodaj-dlya-avito-integratsiya-api.html",
-   "date": "2026-11-21T06:03:59+00:00",
-   "fit": 89,
-   "price": 76000,
-   "hours": 8,
-   "budget": "80 000 ₽",
-   "why": "Парсер / автоматизация: совпало «api, интеграц». Бюджет клиента ~80 000 ₽"
-  },
-  {
-   "id": "e9706adbc189",
-   "title": "Сделать интернет магазин",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5529989/sdelat-internet-magazin-.html",
-   "date": "2026-11-21T06:19:36+00:00",
-   "fit": 69,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «интернет-магазин, сайт». Бюджет не указан — цена по ставке, ~12 ч"
   }
  ]
 }
