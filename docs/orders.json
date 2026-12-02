@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-02T07:14:09.923681+00:00",
+ "updated": "2026-12-02T09:52:43.613160+00:00",
  "orders": [
+  {
+   "id": "487e65f41644",
+   "title": "Мобильное приложение для магазина одежды (Бюджет: 120 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531222/mobilnoe-prilojenie-dlya-magazina-odejdyi.html",
+   "date": "2026-12-02T09:07:19+00:00",
+   "fit": 97,
+   "price": 114000,
+   "hours": 40,
+   "budget": "120 000 ₽",
+   "why": "Приложение: совпало «android, ios, мобильн, приложение». Бюджет клиента ~120 000 ₽"
+  },
+  {
+   "id": "bb7ecf0ab74a",
+   "title": "Создать сайт на WordPress",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531218/sozdat-sayt-na-wordpress.html",
+   "date": "2026-12-02T08:28:14+00:00",
+   "fit": 89,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «wordpress, сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "9f5ef3e2282e",
+   "title": "Дизайн интернет-магазина мангалы, костровые чаши (Бюджет: 12 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531213/dizayn-internet-magazina-mangalyi-kostrovyie-chashi.html",
+   "date": "2026-12-02T07:45:21+00:00",
+   "fit": 79,
+   "price": 11500,
+   "hours": 12,
+   "budget": "12 000 ₽",
+   "why": "Сайт / лендинг: совпало «интернет-магазин, сайт». Бюджет клиента ~12 000 ₽"
+  },
+  {
+   "id": "5cbf8c70bdbe",
+   "title": "Настроить интеграцию Parts.Resourc",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531216/nastroit-integratsiyu-partsresourc.html",
+   "date": "2026-12-02T07:45:29+00:00",
+   "fit": 67,
+   "price": 12000,
+   "hours": 8,
+   "budget": "",
+   "why": "Парсер / автоматизация: совпало «интеграц». Бюджет не указан — цена по ставке, ~8 ч"
+  },
+  {
+   "id": "ce8997d41e17",
+   "title": "Фирменный стиль для клининговой компании",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531223/firmennyiy-stil-dlya-kliningovoy-kompanii.html",
+   "date": "2026-12-02T09:07:28+00:00",
+   "fit": 67,
+   "price": 9000,
+   "hours": 6,
+   "budget": "",
+   "why": "Логотип / фирменный стиль: совпало «фирменный стиль». Бюджет не указан — цена по ставке, ~6 ч"
+  },
+  {
+   "id": "71d462c8f375",
+   "title": "Настройка и запуск рекламы в Яндекс Директ (для всех)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531227/nastroyka-i-zapusk-reklamyi-v-yandeks-direkt.html",
+   "date": "2026-12-02T09:42:31+00:00",
+   "fit": 57,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
   {
    "id": "12bbd374bafb",
    "title": "Верстка сайта производителя ДГУ: подбор и генерация фото, работа с нашими видео",
@@ -2328,78 +2400,6 @@
    "hours": 8,
    "budget": "3 000 ₽",
    "why": "Парсер / автоматизация: совпало «парсинг». Бюджет клиента ~3 000 ₽"
-  },
-  {
-   "id": "801a44caaf46",
-   "title": "Организация нетривиального конкурса-розыгрыша",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530046/organizatsiya-netrivialnogo-konkursa-rozyigryisha-.html",
-   "date": "2026-11-21T11:27:58+00:00",
-   "fit": 57,
-   "price": 60000,
-   "hours": 40,
-   "budget": "",
-   "why": "Приложение: совпало «приложение». Бюджет не указан — цена по ставке, ~40 ч"
-  },
-  {
-   "id": "7f5acaa5e8ba",
-   "title": "Инженер-конструктор для разработки электромеханического оборудования (для всех)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530036/injener-konstruktor-dlya-razrabotki-elektromehanicheskogo-oborudovaniya.html",
-   "date": "2026-11-21T10:03:02+00:00",
-   "fit": 57,
-   "price": 12000,
-   "hours": 8,
-   "budget": "",
-   "why": "Парсер / автоматизация: совпало «интеграц». Бюджет не указан — цена по ставке, ~8 ч"
-  },
-  {
-   "id": "e0e4dc582abb",
-   "title": "Публикация мобильного приложения",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530030/publikatsiya-mobilnogo-prilojeniya.html",
-   "date": "2026-11-21T09:26:07+00:00",
-   "fit": 79,
-   "price": 60000,
-   "hours": 40,
-   "budget": "",
-   "why": "Приложение: совпало «мобильн, приложение». Бюджет не указан — цена по ставке, ~40 ч"
-  },
-  {
-   "id": "323f1ff2fc1b",
-   "title": "Bнженер-конструктор для разработки электромеханического оборудования (для всех)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530036/bnjener-konstruktor-dlya-razrabotki-elektromehanicheskogo-oborudovaniya.html",
-   "date": "2026-11-21T10:03:02+00:00",
-   "fit": 57,
-   "price": 12000,
-   "hours": 8,
-   "budget": "",
-   "why": "Парсер / автоматизация: совпало «интеграц». Бюджет не указан — цена по ставке, ~8 ч"
-  },
-  {
-   "id": "31b125fb5d14",
-   "title": "Сайт на WordPress (для всех)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530024/sayt-na-wordpress.html",
-   "date": "2026-11-21T08:24:43+00:00",
-   "fit": 89,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «wordpress, сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "cd820806a114",
-   "title": "2D-интро (9 сек): композитинг взрыва, частиц земли и вспышек выстрелов (для всех)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530021/2d-intro-9-sek-kompoziting-vzryiva-chastits-zemli-i-vspyishek-vyistrelov.html",
-   "date": "2026-11-21T08:01:50+00:00",
-   "fit": 69,
-   "price": 9000,
-   "hours": 6,
-   "budget": "",
-   "why": "Логотип / фирменный стиль: совпало «лого, логотип». Бюджет не указан — цена по ставке, ~6 ч"
   }
  ]
 }
