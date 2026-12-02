@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-02T18:48:46.502221+00:00",
+ "updated": "2026-12-02T20:57:55.686128+00:00",
  "orders": [
+  {
+   "id": "d4efc3265e17",
+   "title": "Сделать профессиональный лендинг со всеми платежными системами для моей компании в «Батуми» (Бюджет: 100 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531299/sdelat-professionalnyiy-lending-so-vsemi-platejnyimi-sistemami-dlya-moey-kompanii-v-batumi-.html",
+   "date": "2026-12-02T20:17:52+00:00",
+   "fit": 91,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «лендинг, одностраничн, сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "50da1d7d3f58",
+   "title": "Нужен WordPress-разработчик: переделать шапку сайта на старом сайте по образцу с сайта-референса",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531296/nujen-wordpress-razrabotchik-peredelat-shapku-sayta-na-starom-sayte-po-obraztsu-s-sayta-referensa.html",
+   "date": "2026-12-02T20:24:50+00:00",
+   "fit": 89,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «wordpress, сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "4cb3188f7c75",
+   "title": "Новый сайт театра: публичная часть и удобная админка (Бюджет: 60 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531283/novyiy-sayt-teatra-publichnaya-chast-i-udobnaya-adminka.html",
+   "date": "2026-12-02T16:57:17+00:00",
+   "fit": 67,
+   "price": 57000,
+   "hours": 12,
+   "budget": "60 000 ₽",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~60 000 ₽"
+  },
+  {
+   "id": "e415db7ceb0a",
+   "title": "CRM для IT-компании",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531308/crm-dlya-it-kompanii.html",
+   "date": "2026-12-02T20:21:23+00:00",
+   "fit": 57,
+   "price": 12000,
+   "hours": 8,
+   "budget": "",
+   "why": "Парсер / автоматизация: совпало «api». Бюджет не указан — цена по ставке, ~8 ч"
+  },
+  {
+   "id": "7bf02365e616",
+   "title": "Запустить рост и монетизацию AI-бота в Telegram (CustDev, гипотезы, трафик) (Бюджет: 10 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531297/zapustit-rost-i-monetizatsiyu-ai-bota-v-telegram-custdev-gipotezyi-trafik.html",
+   "date": "2026-12-02T20:20:47+00:00",
+   "fit": 57,
+   "price": 9500,
+   "hours": 14,
+   "budget": "10 000 ₽",
+   "why": "Telegram-бот: совпало «telegram-бот». Бюджет клиента ~10 000 ₽"
+  },
   {
    "id": "f32a7e29004d",
    "title": "Дизайн и сборка сайта для стоматологии на Tilda",
@@ -2340,66 +2400,6 @@
    "hours": 12,
    "budget": "30 000 ₽",
    "why": "Сайт / лендинг: совпало «html, wordpress, сайт». Бюджет клиента ~30 000 ₽"
-  },
-  {
-   "id": "33779735d739",
-   "title": "Маркетолог для первого платного запуска — онлайн-сервиса для трейдеров (для всех)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530129/marketolog-dlya-pervogo-platnogo-zapuska--onlayn-servisa-dlya-treyderov.html",
-   "date": "2026-11-22T14:14:35+00:00",
-   "fit": 57,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "6abbb15ea590",
-   "title": "Дизайнер лендингов",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530111/dizayner-lendingov.html",
-   "date": "2026-11-22T12:52:24+00:00",
-   "fit": 79,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «лендинг, сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "952d78ed1f9b",
-   "title": "Парсинг",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530117/parsing.html",
-   "date": "2026-11-22T12:36:50+00:00",
-   "fit": 67,
-   "price": 12000,
-   "hours": 8,
-   "budget": "",
-   "why": "Парсер / автоматизация: совпало «парсинг». Бюджет не указан — цена по ставке, ~8 ч"
-  },
-  {
-   "id": "394817175318",
-   "title": "Доработка сайта на WordPress: заявки с формы и кнопка на мобильном",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530107/dorabotka-sayta-na-wordpress-zayavki-s-formyi-i-knopka-na-mobilnom.html",
-   "date": "2026-11-22T09:23:02+00:00",
-   "fit": 89,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «wordpress, сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "b57921e540f2",
-   "title": "Комплексное восстановление сайта, удаление вирусов и устранение технических ошибок",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530103/kompleksnoe-vosstanovlenie-sayta-udalenie-virusov-i-ustranenie-tehnicheskih-oshibok.html",
-   "date": "2026-11-22T08:51:16+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
   }
  ]
 }
