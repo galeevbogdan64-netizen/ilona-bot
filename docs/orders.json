@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-03T03:28:51.433418+00:00",
+ "updated": "2026-12-03T05:56:05.036131+00:00",
  "orders": [
+  {
+   "id": "22f23aa33446",
+   "title": "создание мультиязычного сайта",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531313/sozdanie-multiyazyichnogo-sayta.html",
+   "date": "2026-12-03T04:47:04+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "b48f363a5bfa",
+   "title": "Интеграция ComfyUI (генерация и склейка 4K-видео) и доработка анимации/мимики 3D-аватара (Бюджет: 196 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531311/integratsiya-comfyui-generatsiya-i-skleyka-4k-video-i-dorabotka-animatsii-mimiki-3d-avatara.html",
+   "date": "2026-12-03T04:46:39+00:00",
+   "fit": 67,
+   "price": 186000,
+   "hours": 8,
+   "budget": "196 000 ₽",
+   "why": "Парсер / автоматизация: совпало «интеграц». Бюджет клиента ~196 000 ₽"
+  },
+  {
+   "id": "24ebad7afccf",
+   "title": "Чуть поправить верстку (Бюджет: 250 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531314/chut-popravit-verstku.html",
+   "date": "2026-12-03T01:58:47+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «верстк». Бюджет не указан — цена по ставке, ~12 ч"
+  },
   {
    "id": "d4efc3265e17",
    "title": "Сделать профессиональный лендинг со всеми платежными системами для моей компании в «Батуми» (Бюджет: 100 ₽)",
@@ -2364,42 +2400,6 @@
    "hours": 8,
    "budget": "15 000 ₽",
    "why": "Парсер / автоматизация: совпало «автоматизац». Бюджет клиента ~15 000 ₽"
-  },
-  {
-   "id": "2330b4d3e4e7",
-   "title": "Нужен Парсинг с ВБ на Каспий магазин",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530141/nujen-parsing-s-vb-na-kaspiy-magazin.html",
-   "date": "2026-11-22T17:53:52+00:00",
-   "fit": 67,
-   "price": 95000,
-   "hours": 8,
-   "budget": "100 000 ₽",
-   "why": "Парсер / автоматизация: совпало «парсинг». Бюджет клиента ~100 000 ₽"
-  },
-  {
-   "id": "bb6f14003e05",
-   "title": "Маркетолог для запуска — первые платные подписчики, 5–10 размещений (для всех)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530129/marketolog-dlya-zapuska--pervyie-platnyie-podpischiki-510-razmescheniy.html",
-   "date": "2026-11-22T14:14:35+00:00",
-   "fit": 57,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "f9fb226897d6",
-   "title": "Разработка сайта-базы знаний с личным кабинетом и платными подписками (WordPress, Robokassa) (Бюджет: 30 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530123/razrabotka-sayta-bazyi-znaniy-s-lichnyim-kabinetom-i-platnyimi-podpiskami-wordpress-robokassa.html",
-   "date": "2026-11-22T13:43:07+00:00",
-   "fit": 97,
-   "price": 28500,
-   "hours": 12,
-   "budget": "30 000 ₽",
-   "why": "Сайт / лендинг: совпало «html, wordpress, сайт». Бюджет клиента ~30 000 ₽"
   }
  ]
 }
