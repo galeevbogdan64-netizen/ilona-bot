@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-03T10:56:49.453189+00:00",
+ "updated": "2026-12-03T13:16:16.408346+00:00",
  "orders": [
+  {
+   "id": "fc63648d27f7",
+   "title": "3-страничный сайт на Tilda (Zero Block) для корпоративных заказов на пошив мерча (Бюджет: 30 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531349/3-stranichnyiy-sayt-na-tilda-zero-block-dlya-korporativnyih-zakazov-na-poshiv-mercha.html",
+   "date": "2026-12-03T10:58:43+00:00",
+   "fit": 89,
+   "price": 28500,
+   "hours": 12,
+   "budget": "30 000 ₽",
+   "why": "Сайт / лендинг: совпало «tilda, сайт». Бюджет клиента ~30 000 ₽"
+  },
+  {
+   "id": "9fdc9d2160d5",
+   "title": "Разработка Telegram-бота по подписке с приемом оплат + настройка 3 Linux VPS",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531330/razrabotka-telegram-bota-po-podpiske-s-priemom-oplat--nastroyka-3-linux-vps.html",
+   "date": "2026-12-03T08:31:08+00:00",
+   "fit": 67,
+   "price": 21000,
+   "hours": 14,
+   "budget": "",
+   "why": "Telegram-бот: совпало «telegram-бот». Бюджет не указан — цена по ставке, ~14 ч"
+  },
+  {
+   "id": "572cc6f00aa7",
+   "title": "UX/UI - анализ сайта",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531328/ux-ui---analiz-sayta.html",
+   "date": "2026-12-03T08:24:32+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "cf475442c82d",
+   "title": "Сбор контактов",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531329/sbor-kontaktov.html",
+   "date": "2026-12-03T08:30:45+00:00",
+   "fit": 57,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "7b37652aa2ca",
+   "title": "Аудит/ревью принципиальной схемы и трассировки печатной платы (для всех)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531354/audit-revyu-printsipialnoy-shemyi-i-trassirovki-pechatnoy-platyi.html",
+   "date": "2026-12-03T11:22:26+00:00",
+   "fit": 57,
+   "price": 47500,
+   "hours": 6,
+   "budget": "50 000 ₽",
+   "why": "Логотип / фирменный стиль: совпало «лого». Бюджет клиента ~50 000 ₽"
+  },
+  {
+   "id": "be64d4ce74c0",
+   "title": "Вычитка текстов на иврите (носитель языка) — онлайн-курс и VR-тренинг, до 4 декабря (для всех)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531352/vyichitka-tekstov-na-ivrite-nositel-yazyika--onlayn-kurs-i-vr-trening-do-4-dekabrya.html",
+   "date": "2026-12-03T11:09:43+00:00",
+   "fit": 57,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
   {
    "id": "d39afc631d60",
    "title": "Нужен видеоролик 1-3 минуты",
@@ -2328,78 +2400,6 @@
    "hours": 12,
    "budget": "50 000 ₽",
    "why": "Сайт / лендинг: совпало «лендинг, сайт». Бюджет клиента ~50 000 ₽"
-  },
-  {
-   "id": "0bba97760605",
-   "title": "🚀 Ищем бета-тестировщиков (Бюджет: 10 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530188/-ischem-beta-testirovschikov-.html",
-   "date": "2026-11-23T07:51:55+00:00",
-   "fit": 69,
-   "price": 9500,
-   "hours": 40,
-   "budget": "10 000 ₽",
-   "why": "Приложение: совпало «ios, приложение». Бюджет клиента ~10 000 ₽"
-  },
-  {
-   "id": "5d22b30e0516",
-   "title": "Сайт депиляция в салон красоты (Бюджет: 5 900 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530202/sayt-depilyatsiya-v-salon-krasotyi.html",
-   "date": "2026-11-23T09:17:41+00:00",
-   "fit": 67,
-   "price": 5500,
-   "hours": 12,
-   "budget": "5 900 ₽",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~5 900 ₽"
-  },
-  {
-   "id": "6f32907e08ad",
-   "title": "Разработка разделов ПД и РД геотехническому мониторингу для ПС 220 кВ",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5526285/razrabotka-razdelov-pd-i-rd-geotehnicheskomu-monitoringu-dlya-ps-220-kv-.html",
-   "date": "2026-11-23T06:42:18+00:00",
-   "fit": 57,
-   "price": 60000,
-   "hours": 40,
-   "budget": "",
-   "why": "Приложение: совпало «приложение». Бюджет не указан — цена по ставке, ~40 ч"
-  },
-  {
-   "id": "e003d71d132d",
-   "title": "Верстка сайта на Фигме",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530162/verstka-sayta-na-figme-.html",
-   "date": "2026-11-23T04:51:29+00:00",
-   "fit": 97,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «верстк, лендинг, сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "7f6a3784a29f",
-   "title": "Нужен разработчик собственного скрипта Чита для игры",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530157/nujen-razrabotchik-sobstvennogo-skripta-chita-dlya-igryi-.html",
-   "date": "2026-11-23T04:52:10+00:00",
-   "fit": 67,
-   "price": 12000,
-   "hours": 8,
-   "budget": "",
-   "why": "Парсер / автоматизация: совпало «скрипт». Бюджет не указан — цена по ставке, ~8 ч"
-  },
-  {
-   "id": "a68b6bd5ac0a",
-   "title": "Настроить контекстную рекламу",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530167/nastroit-kontekstnuyu-reklamu.html",
-   "date": "2026-11-23T04:54:49+00:00",
-   "fit": 57,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
   }
  ]
 }
