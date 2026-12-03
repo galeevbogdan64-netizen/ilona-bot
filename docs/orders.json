@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-03T15:50:59.123870+00:00",
+ "updated": "2026-12-03T17:55:10.577529+00:00",
  "orders": [
+  {
+   "id": "9a29bd0ddc06",
+   "title": "Восстановить и запустить Telegram-бота на новом VPS",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531369/vosstanovit-i-zapustit-telegram-bota-na-novom-vps.html",
+   "date": "2026-12-03T13:46:00+00:00",
+   "fit": 67,
+   "price": 21000,
+   "hours": 14,
+   "budget": "",
+   "why": "Telegram-бот: совпало «telegram-бот». Бюджет не указан — цена по ставке, ~14 ч"
+  },
+  {
+   "id": "e243fafb73f2",
+   "title": "Необходимо создать видеоинструкцию по использованию Telegram-бота. (для всех)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531372/neobhodimo-sozdat-videoinstruktsiyu-po-ispolzovaniyu-telegram-bota.html",
+   "date": "2026-12-03T14:08:54+00:00",
+   "fit": 67,
+   "price": 21000,
+   "hours": 14,
+   "budget": "",
+   "why": "Telegram-бот: совпало «telegram-бот». Бюджет не указан — цена по ставке, ~14 ч"
+  },
+  {
+   "id": "4e496947d672",
+   "title": "Чат-бот ВК для гостевого комплекса (для всех)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531367/chat-bot-vk-dlya-gostevogo-kompleksa-.html",
+   "date": "2026-12-03T13:23:27+00:00",
+   "fit": 67,
+   "price": 21000,
+   "hours": 14,
+   "budget": "",
+   "why": "Telegram-бот: совпало «чат-бот». Бюджет не указан — цена по ставке, ~14 ч"
+  },
+  {
+   "id": "a48fc07b2e3e",
+   "title": "Лабораторные по СИИ: дерево решений и экспертная система в ESWin (Бюджет: 4 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531377/laboratornyie-po-sii-derevo-resheniy-i-ekspertnaya-sistema-v-eswin.html",
+   "date": "2026-12-03T15:47:17+00:00",
+   "fit": 57,
+   "price": 4000,
+   "hours": 8,
+   "budget": "4 000 ₽",
+   "why": "Парсер / автоматизация: совпало «python». Бюджет клиента ~4 000 ₽"
+  },
+  {
+   "id": "b7ed1e7de2ba",
+   "title": "Дизайн баннера 3*6 м по городу (Бюджет: 20 000 ₽, для всех)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531384/dizayn-bannera-36-m-po-gorodu.html",
+   "date": "2026-12-03T16:36:14+00:00",
+   "fit": 57,
+   "price": 19000,
+   "hours": 6,
+   "budget": "20 000 ₽",
+   "why": "Логотип / фирменный стиль: совпало «брендбук». Бюджет клиента ~20 000 ₽"
+  },
   {
    "id": "fc63648d27f7",
    "title": "3-страничный сайт на Tilda (Zero Block) для корпоративных заказов на пошив мерча (Бюджет: 30 000 ₽)",
@@ -2340,66 +2400,6 @@
    "hours": 6,
    "budget": "",
    "why": "Логотип / фирменный стиль: совпало «лого, логотип». Бюджет не указан — цена по ставке, ~6 ч"
-  },
-  {
-   "id": "dfa4915b7e68",
-   "title": "сделать дизайн интернет-магазина на cms Битрикс",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530226/sdelat-dizayn-internet-magazina-na-cms-bitriks.html",
-   "date": "2026-11-23T11:41:23+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «интернет-магазин». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "6468b9492536",
-   "title": "Нужен экспертный SEO-аудит сайта фотографа в СПб + работа по продвижению ресурса",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530215/nujen-ekspertnyiy-seo-audit-sayta-fotografa-v-spb--rabota-po-prodvijeniyu-resursa.html",
-   "date": "2026-11-23T11:20:13+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "3abb249ff325",
-   "title": "Перенос сайта (PHP 8.3 + SQLite) на Timeweb + SEO-настройки и почта (для всех)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530212/perenos-sayta-php-83--sqlite-na-timeweb--seo-nastroyki-i-pochta.html",
-   "date": "2026-11-23T10:42:40+00:00",
-   "fit": 67,
-   "price": 24000,
-   "hours": 12,
-   "budget": "25 000 ₽",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~25 000 ₽"
-  },
-  {
-   "id": "8e6c154f6255",
-   "title": "Переводчик текстов | Русский-Английский",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530204/perevodchik-tekstov--russkiy-angliyskiy.html",
-   "date": "2026-11-23T09:47:57+00:00",
-   "fit": 57,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «лендинг». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "dabdb8640c29",
-   "title": "Нужно сделать сайт для бутика (Бюджет: 50 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530197/nujno-sdelat-sayt-dlya-butika-.html",
-   "date": "2026-11-23T08:57:27+00:00",
-   "fit": 79,
-   "price": 47500,
-   "hours": 12,
-   "budget": "50 000 ₽",
-   "why": "Сайт / лендинг: совпало «лендинг, сайт». Бюджет клиента ~50 000 ₽"
   }
  ]
 }
