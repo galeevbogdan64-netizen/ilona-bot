@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-04T08:43:04.054384+00:00",
+ "updated": "2026-12-04T10:00:34.846989+00:00",
  "orders": [
+  {
+   "id": "34056a1d17bd",
+   "title": "Разработка логотипа отраслевой B2B-платформы",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531441/razrabotka-logotipa-otraslevoy-b2b-platformyi.html",
+   "date": "2026-12-04T09:52:23+00:00",
+   "fit": 89,
+   "price": 9000,
+   "hours": 6,
+   "budget": "",
+   "why": "Логотип / фирменный стиль: совпало «лого, логотип». Бюджет не указан — цена по ставке, ~6 ч"
+  },
+  {
+   "id": "790f5ba61d9a",
+   "title": "Автоматизация построения моделей в Компас-3D.",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531432/avtomatizatsiya-postroeniya-modeley-v-kompas-3d.html",
+   "date": "2026-12-04T08:47:28+00:00",
+   "fit": 79,
+   "price": 12000,
+   "hours": 8,
+   "budget": "",
+   "why": "Парсер / автоматизация: совпало «автоматизац, скрипт». Бюджет не указан — цена по ставке, ~8 ч"
+  },
+  {
+   "id": "dfc63068b82c",
+   "title": "Нужна детализированная онлайн 3д модель очков для сайта (Бюджет: 10 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531438/nujna-detalizirovannaya-onlayn-3d-model-ochkov-dlya-sayta.html",
+   "date": "2026-12-04T09:50:56+00:00",
+   "fit": 67,
+   "price": 9500,
+   "hours": 12,
+   "budget": "10 000 ₽",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~10 000 ₽"
+  },
+  {
+   "id": "4b77168639c5",
+   "title": "Техническая поддержка Битрикс24 и интеграций с Telphin и Wazzup",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531439/tehnicheskaya-podderjka-bitriks24-i-integratsiy-s-telphin-i-wazzup.html",
+   "date": "2026-12-04T09:50:42+00:00",
+   "fit": 67,
+   "price": 12000,
+   "hours": 8,
+   "budget": "",
+   "why": "Парсер / автоматизация: совпало «интеграц». Бюджет не указан — цена по ставке, ~8 ч"
+  },
+  {
+   "id": "944d8224c177",
+   "title": "Разработать дизайн сайта",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531440/razrabotat-dizayn-sayta.html",
+   "date": "2026-12-04T09:50:29+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "22738cf4d2a8",
+   "title": "Настройка системы сокращения ссылок и резервного копирования (Бюджет: 30 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531443/nastroyka-sistemyi-sokrascheniya-ssyilok-i-rezervnogo-kopirovaniya.html",
+   "date": "2026-12-04T09:52:41+00:00",
+   "fit": 57,
+   "price": 28500,
+   "hours": 12,
+   "budget": "30 000 ₽",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~30 000 ₽"
+  },
   {
    "id": "e3c9742ebe0d",
    "title": "Повышение конверсии сайта — ищем опытного специалиста (Бюджет: 25 000 ₽)",
@@ -2328,78 +2400,6 @@
    "hours": 6,
    "budget": "1 000 ₽",
    "why": "Логотип / фирменный стиль: совпало «лого, логотип». Бюджет клиента ~1 000 ₽"
-  },
-  {
-   "id": "61306b478652",
-   "title": "Разработка сайта для салона депиляции (Бюджет: 5 900 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530277/razrabotka-sayta-dlya-salona-depilyatsii.html",
-   "date": "2026-11-24T06:04:58+00:00",
-   "fit": 67,
-   "price": 5500,
-   "hours": 12,
-   "budget": "5 900 ₽",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~5 900 ₽"
-  },
-  {
-   "id": "c651b504ecb0",
-   "title": "нарисовать два логотипа для такси (Бюджет: 1 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530306/narisovat-dva-logotipa-dlya-taksi.html",
-   "date": "2026-11-24T06:04:13+00:00",
-   "fit": 64,
-   "price": 3000,
-   "hours": 6,
-   "budget": "1 000 ₽",
-   "why": "Логотип / фирменный стиль: совпало «лого, логотип». Бюджет клиента ~1 000 ₽"
-  },
-  {
-   "id": "3236cbb68c51",
-   "title": "парсинг сайта (Бюджет: 180 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530307/parsing-sayta.html",
-   "date": "2026-11-24T05:33:46+00:00",
-   "fit": 67,
-   "price": 171000,
-   "hours": 12,
-   "budget": "180 000 ₽",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~180 000 ₽"
-  },
-  {
-   "id": "1a51efe1de08",
-   "title": "Поиск ставок на международные грузоперевозки — сдельная оплата (Бюджет: 10 000 ₽, для всех)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530287/poisk-stavok-na-mejdunarodnyie-gruzoperevozki--sdelnaya-oplata.html",
-   "date": "2026-11-23T21:49:33+00:00",
-   "fit": 69,
-   "price": 9500,
-   "hours": 8,
-   "budget": "10 000 ₽",
-   "why": "Парсер / автоматизация: совпало «автоматизац, парсинг». Бюджет клиента ~10 000 ₽"
-  },
-  {
-   "id": "0202139f556d",
-   "title": "Настроить S3 хранилище (Бюджет: 6 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530283/nastroit-s3-hranilische.html",
-   "date": "2026-11-23T20:26:13+00:00",
-   "fit": 57,
-   "price": 5500,
-   "hours": 12,
-   "budget": "6 000 ₽",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~6 000 ₽"
-  },
-  {
-   "id": "d6dc542e50d0",
-   "title": "Создание многостраничного сайта спортивной федерации",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530272/sozdanie-mnogostranichnogo-sayta-sportivnoy-federatsii-.html",
-   "date": "2026-11-23T19:46:19+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
   }
  ]
 }
