@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-04T16:00:09.497435+00:00",
+ "updated": "2026-12-04T23:08:09.224461+00:00",
  "orders": [
+  {
+   "id": "1fb11be7d8a2",
+   "title": "Разработка Telegram-бота для автоматического поиска лотов на интернет-аукционах",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531477/razrabotka-telegram-bota-dlya-avtomaticheskogo-poiska-lotov-na-internet-auktsionah.html",
+   "date": "2026-12-04T15:14:23+00:00",
+   "fit": 67,
+   "price": 21000,
+   "hours": 14,
+   "budget": "",
+   "why": "Telegram-бот: совпало «telegram-бот». Бюджет не указан — цена по ставке, ~14 ч"
+  },
+  {
+   "id": "ff1b55eb2069",
+   "title": "Аудит сайта (UX / user journeys + SEO и точки роста трафика)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531484/audit-sayta-ux---user-journeys--seo-i-tochki-rosta-trafika.html",
+   "date": "2026-12-04T17:23:28+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "c879d5fe6717",
+   "title": "Логотип пекарни (Бюджет: 1 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531491/logotip-pekarni-.html",
+   "date": "2026-12-04T18:18:55+00:00",
+   "fit": 64,
+   "price": 3000,
+   "hours": 6,
+   "budget": "1 000 ₽",
+   "why": "Логотип / фирменный стиль: совпало «лого, логотип». Бюджет клиента ~1 000 ₽"
+  },
+  {
+   "id": "e5d07770edfd",
+   "title": "Разработать интерфейс с возможностью добавлять правила распознавания транзакций",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531489/razrabotat-interfeys-s-vozmojnostyu-dobavlyat-pravila-raspoznavaniya-tranzaktsiy.html",
+   "date": "2026-12-04T18:19:03+00:00",
+   "fit": 57,
+   "price": 12000,
+   "hours": 8,
+   "budget": "",
+   "why": "Парсер / автоматизация: совпало «python». Бюджет не указан — цена по ставке, ~8 ч"
+  },
   {
    "id": "7c9324d75b20",
    "title": "Скрипт для автоматизации Telegram",
@@ -2352,54 +2400,6 @@
    "hours": 8,
    "budget": "",
    "why": "Парсер / автоматизация: совпало «python». Бюджет не указан — цена по ставке, ~8 ч"
-  },
-  {
-   "id": "f9b52e32f53a",
-   "title": "Автоматизация еженедельной финансовой отчетности и Unit-экономики (WB + Ozon API) (Бюджет: 25 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530385/avtomatizatsiya-ejenedelnoy-finansovoy-otchetnosti-i-unit-ekonomiki-wb--ozon-api.html",
-   "date": "2026-11-24T17:43:11+00:00",
-   "fit": 89,
-   "price": 24000,
-   "hours": 8,
-   "budget": "25 000 ₽",
-   "why": "Парсер / автоматизация: совпало «api, автоматизац». Бюджет клиента ~25 000 ₽"
-  },
-  {
-   "id": "714778001ef7",
-   "title": "Парсер WB → Kaspi с созданием карточек, автообновлением цен и остатков (Бюджет: 20 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530392/parser-wb--kaspi-s-sozdaniem-kartochek-avtoobnovleniem-tsen-i-ostatkov.html",
-   "date": "2026-11-24T20:03:45+00:00",
-   "fit": 67,
-   "price": 19000,
-   "hours": 8,
-   "budget": "20 000 ₽",
-   "why": "Парсер / автоматизация: совпало «парсер». Бюджет клиента ~20 000 ₽"
-  },
-  {
-   "id": "7b138ef19561",
-   "title": "Создать сайт",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530405/sozdat-sayt.html",
-   "date": "2026-11-24T19:58:18+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "d03cd4842dca",
-   "title": "Размещение сайта на облачном сервере",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530373/razmeschenie-sayta-na-oblachnom-servere.html",
-   "date": "2026-11-24T15:32:04+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
   }
  ]
 }
