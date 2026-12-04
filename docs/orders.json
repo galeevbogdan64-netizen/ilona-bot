@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-04T10:00:34.846989+00:00",
+ "updated": "2026-12-04T11:19:07.583781+00:00",
  "orders": [
+  {
+   "id": "4246e4457079",
+   "title": "Создать сайтик на вордпресее",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531447/sozdat-saytik-na-vordpresee.html",
+   "date": "2026-12-04T10:38:05+00:00",
+   "fit": 79,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «вордпресс, сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "2edd3f905a09",
+   "title": "Hospital доработка Godot игры",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531452/hospital-dorabotka-godot-igryi.html",
+   "date": "2026-12-04T10:53:18+00:00",
+   "fit": 69,
+   "price": 60000,
+   "hours": 40,
+   "budget": "",
+   "why": "Приложение: совпало «android, мобильн». Бюджет не указан — цена по ставке, ~40 ч"
+  },
+  {
+   "id": "2382bc449c77",
+   "title": "Небольшая правка на сайте WP и перенос сайта на другой домен",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531450/nebolshaya-pravka-na-sayte-wp-i-perenos-sayta-na-drugoy-domen.html",
+   "date": "2026-12-04T10:53:34+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
   {
    "id": "34056a1d17bd",
    "title": "Разработка логотипа отраслевой B2B-платформы",
@@ -2364,42 +2400,6 @@
    "hours": 12,
    "budget": "",
    "why": "Сайт / лендинг: совпало «лендинг». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "61cde4d3be59",
-   "title": "Доработка сайта WP",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530337/dorabotka-sayta-wp-.html",
-   "date": "2026-11-24T10:31:06+00:00",
-   "fit": 91,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «woocommerce, верстк, сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "e49e26d0d711",
-   "title": "Реклама для наружной рекламы ( суперсайт )",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530330/reklama-dlya-narujnoy-reklamyi--supersayt-.html",
-   "date": "2026-11-24T09:37:53+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "a7ba36e2cc2e",
-   "title": "Нужен простой логотип для торговой марки (Бюджет: 1 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530314/nujen-prostoy-logotip-dlya-torgovoy-marki.html",
-   "date": "2026-11-24T07:39:48+00:00",
-   "fit": 64,
-   "price": 3000,
-   "hours": 6,
-   "budget": "1 000 ₽",
-   "why": "Логотип / фирменный стиль: совпало «лого, логотип». Бюджет клиента ~1 000 ₽"
   }
  ]
 }
