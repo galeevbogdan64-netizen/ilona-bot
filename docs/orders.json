@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-04T07:04:30.668263+00:00",
+ "updated": "2026-12-04T08:43:04.054384+00:00",
  "orders": [
+  {
+   "id": "e3c9742ebe0d",
+   "title": "Повышение конверсии сайта — ищем опытного специалиста (Бюджет: 25 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531430/povyishenie-konversii-sayta--ischem-opyitnogo-spetsialista.html",
+   "date": "2026-12-04T08:08:25+00:00",
+   "fit": 67,
+   "price": 24000,
+   "hours": 12,
+   "budget": "25 000 ₽",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~25 000 ₽"
+  },
+  {
+   "id": "8ac49277552b",
+   "title": "Сайт конструктор",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531429/sayt-konstruktor.html",
+   "date": "2026-12-04T08:08:07+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "5ab9779dd459",
+   "title": "Интернет магазин (Бюджет: 100 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531426/internet-magazin.html",
+   "date": "2026-12-04T07:13:45+00:00",
+   "fit": 57,
+   "price": 95000,
+   "hours": 12,
+   "budget": "100 000 ₽",
+   "why": "Сайт / лендинг: совпало «интернет-магазин». Бюджет клиента ~100 000 ₽"
+  },
   {
    "id": "12a17112c45e",
    "title": "Перестроить модель из Blender в SolidWorks",
@@ -2364,42 +2400,6 @@
    "hours": 12,
    "budget": "",
    "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "1fa8f90c6c10",
-   "title": "Заменить в модуле базы с геоопределением",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530270/zamenit-v-module-bazyi-s-geoopredeleniem.html",
-   "date": "2026-11-23T19:03:10+00:00",
-   "fit": 57,
-   "price": 12000,
-   "hours": 8,
-   "budget": "",
-   "why": "Парсер / автоматизация: совпало «api». Бюджет не указан — цена по ставке, ~8 ч"
-  },
-  {
-   "id": "2574bbf07e3e",
-   "title": "Требуется Fullstack-разработчик (FastAPI + Flutter) для расширения функционала приложения",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530261/trebuetsya-fullstack-razrabotchik-fastapi--flutter-dlya-rasshireniya-funktsionala-prilojeniya.html",
-   "date": "2026-11-23T16:53:45+00:00",
-   "fit": 67,
-   "price": 12000,
-   "hours": 8,
-   "budget": "",
-   "why": "Парсер / автоматизация: совпало «api». Бюджет не указан — цена по ставке, ~8 ч"
-  },
-  {
-   "id": "5fdd17e1a7d4",
-   "title": "Перерисовать логотип из jpeg в вектор",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530245/pererisovat-logotip-iz-jpeg-v-vektor.html",
-   "date": "2026-11-23T14:01:54+00:00",
-   "fit": 89,
-   "price": 9000,
-   "hours": 6,
-   "budget": "",
-   "why": "Логотип / фирменный стиль: совпало «лого, логотип». Бюджет не указан — цена по ставке, ~6 ч"
   }
  ]
 }
