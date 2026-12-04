@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-04T01:42:50.268655+00:00",
+ "updated": "2026-12-04T03:35:50.983396+00:00",
  "orders": [
+  {
+   "id": "c95894bedd6a",
+   "title": "Интеграция ComfyUI (генерация и склейка 4K-видео) и доработка анимации/мимики 3D-аватара (Бюджет: 199 990 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531410/integratsiya-comfyui-generatsiya-i-skleyka-4k-video-i-dorabotka-animatsii-mimiki-3d-avatara.html",
+   "date": "2026-12-04T00:27:52+00:00",
+   "fit": 67,
+   "price": 190000,
+   "hours": 8,
+   "budget": "199 990 ₽",
+   "why": "Парсер / автоматизация: совпало «интеграц». Бюджет клиента ~199 990 ₽"
+  },
   {
    "id": "15c7f0ccdadf",
    "title": "Доработать андроид приложение",
@@ -2383,18 +2395,6 @@
    "source": "FL.ru",
    "url": "https://www.fl.ru/projects/5530251/mne-nujen-bot-sayt-podoydet-bot-v-tg.html",
    "date": "2026-11-23T15:13:54+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "9c01a9fd7ff7",
-   "title": "SEO-оптимизация сайта",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530242/seo-optimizatsiya-sayta.html",
-   "date": "2026-11-23T13:31:48+00:00",
    "fit": 67,
    "price": 18000,
    "hours": 12,
