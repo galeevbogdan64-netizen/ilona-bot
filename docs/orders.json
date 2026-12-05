@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-05T13:43:41.962255+00:00",
+ "updated": "2026-12-05T21:43:38.036268+00:00",
  "orders": [
+  {
+   "id": "e2f3dad4469c",
+   "title": "Название для магазина (Бюджет: 3 000 ₽, для всех)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531573/nazvanie-dlya-magazina.html",
+   "date": "2026-12-05T17:54:08+00:00",
+   "fit": 57,
+   "price": 3000,
+   "hours": 8,
+   "budget": "3 000 ₽",
+   "why": "Парсер / автоматизация: совпало «скрипт». Бюджет клиента ~3 000 ₽"
+  },
   {
    "id": "16c38ea0f0de",
    "title": "Иконки и картинки для разрабатываемого мобильного приложения",
@@ -2384,18 +2396,6 @@
    "url": "https://www.fl.ru/projects/5530434/dorabotka-logotipa-po-eskizu-i-vyibrannoy-palitre.html",
    "date": "2026-11-25T07:52:35+00:00",
    "fit": 89,
-   "price": 9000,
-   "hours": 6,
-   "budget": "",
-   "why": "Логотип / фирменный стиль: совпало «лого, логотип». Бюджет не указан — цена по ставке, ~6 ч"
-  },
-  {
-   "id": "fd47c4f84b0a",
-   "title": "Создание рекламного баннера 820*60 pix",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530436/sozdanie-reklamnogo-bannera-82060-pix.html",
-   "date": "2026-11-25T07:59:38+00:00",
-   "fit": 69,
    "price": 9000,
    "hours": 6,
    "budget": "",
