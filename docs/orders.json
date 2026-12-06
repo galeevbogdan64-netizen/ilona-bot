@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-06T11:42:02.044442+00:00",
+ "updated": "2026-12-06T19:53:50.419076+00:00",
  "orders": [
+  {
+   "id": "254d8a5d4560",
+   "title": "Добавить раздел на сайт.",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531636/dobavit-razdel-na-sayt.html",
+   "date": "2026-12-06T13:24:42+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "d5529e6babac",
+   "title": "Создание дизайна для рекламы приложения",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5531640/sozdanie-dizayna-dlya-reklamyi-prilojeniya.html",
+   "date": "2026-12-06T14:43:36+00:00",
+   "fit": 57,
+   "price": 60000,
+   "hours": 40,
+   "budget": "",
+   "why": "Приложение: совпало «мобильн». Бюджет не указан — цена по ставке, ~40 ч"
+  },
   {
    "id": "f1b3f086894f",
    "title": "Доработать сайт на Tilda",
@@ -2376,30 +2400,6 @@
    "hours": 40,
    "budget": "",
    "why": "Приложение: совпало «приложение». Бюджет не указан — цена по ставке, ~40 ч"
-  },
-  {
-   "id": "68b72c21b3b3",
-   "title": "Первичная настройка SEO сайта на вордпресс",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530504/pervichnaya-nastroyka-seo-sayta-na-vordpress.html",
-   "date": "2026-11-25T13:50:35+00:00",
-   "fit": 89,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «вордпресс, сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "a45f8bca3f83",
-   "title": "Доработка сайта интернет-магазина на WebAsyst + Shop-Script",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5530498/dorabotka-sayta-internet-magazina-na-webasyst--shop-script.html",
-   "date": "2026-11-25T13:21:13+00:00",
-   "fit": 89,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «интернет-магазин, сайт». Бюджет не указан — цена по ставке, ~12 ч"
   }
  ]
 }
