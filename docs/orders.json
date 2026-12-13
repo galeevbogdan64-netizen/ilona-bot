@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-12T11:14:01.019901+00:00",
+ "updated": "2026-12-13T03:00:33.006502+00:00",
  "orders": [
+  {
+   "id": "6651e75789a7",
+   "title": "Создать поведенческий софт для Android через Ads.",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5532290/sozdat-povedencheskiy-soft-dlya-android-cherez-ads.html",
+   "date": "2026-12-12T20:52:40+00:00",
+   "fit": 67,
+   "price": 60000,
+   "hours": 40,
+   "budget": "",
+   "why": "Приложение: совпало «android». Бюджет не указан — цена по ставке, ~40 ч"
+  },
   {
    "id": "c3d0bf0cdb0f",
    "title": "Кросс-платформенное мобильное и web-приложение",
@@ -2388,18 +2400,6 @@
    "hours": 8,
    "budget": "",
    "why": "Парсер / автоматизация: совпало «api, python». Бюджет не указан — цена по ставке, ~8 ч"
-  },
-  {
-   "id": "a3d9ca00639c",
-   "title": "Устранить причину отправки вирусных сообщений с моего сайта",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531012/ustranit-prichinu-otpravki-virusnyih-soobscheniy-s-moego-sayta.html",
-   "date": "2026-11-30T09:03:56+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
   }
  ]
 }
