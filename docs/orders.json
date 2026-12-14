@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-13T17:58:55.768864+00:00",
+ "updated": "2026-12-14T07:40:25.341492+00:00",
  "orders": [
+  {
+   "id": "92771374dc5f",
+   "title": "Анимация логотипа",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5532386/animatsiya-logotipa.html",
+   "date": "2026-12-14T05:58:49+00:00",
+   "fit": 97,
+   "price": 9000,
+   "hours": 6,
+   "budget": "",
+   "why": "Логотип / фирменный стиль: совпало «logo, лого, логотип». Бюджет не указан — цена по ставке, ~6 ч"
+  },
+  {
+   "id": "c1aa2e523530",
+   "title": "`iOS-приложение: клиент сервиса по подписке` (для всех)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5532370/ios-prilojenie-klient-servisa-po-podpiske.html",
+   "date": "2026-12-14T06:15:05+00:00",
+   "fit": 89,
+   "price": 60000,
+   "hours": 40,
+   "budget": "",
+   "why": "Приложение: совпало «ios, приложение». Бюджет не указан — цена по ставке, ~40 ч"
+  },
+  {
+   "id": "bfa69abf87a1",
+   "title": "Аудит клиентского пути (для всех)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5532378/audit-klientskogo-puti.html",
+   "date": "2026-12-14T06:29:17+00:00",
+   "fit": 69,
+   "price": 24000,
+   "hours": 12,
+   "budget": "25 000 ₽",
+   "why": "Сайт / лендинг: совпало «лендинг, сайт». Бюджет клиента ~25 000 ₽"
+  },
+  {
+   "id": "481e1d289553",
+   "title": "Автоматизация игры",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5532371/avtomatizatsiya-igryi.html",
+   "date": "2026-12-14T06:23:08+00:00",
+   "fit": 67,
+   "price": 12000,
+   "hours": 8,
+   "budget": "",
+   "why": "Парсер / автоматизация: совпало «автоматизац». Бюджет не указан — цена по ставке, ~8 ч"
+  },
+  {
+   "id": "c7605a80e835",
+   "title": "трейдинг через Api с TV на платформу upscale",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5532357/treyding-cherez-api-s-tv-na-platformu-upscale.html",
+   "date": "2026-12-14T06:22:12+00:00",
+   "fit": 67,
+   "price": 12000,
+   "hours": 8,
+   "budget": "",
+   "why": "Парсер / автоматизация: совпало «api». Бюджет не указан — цена по ставке, ~8 ч"
+  },
+  {
+   "id": "5b8a9216ce5a",
+   "title": "Сформировать уточненную декларацию ИП УСН Доход",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5532381/sformirovat-utochnennuyu-deklaratsiyu-ip-usn-dohod.html",
+   "date": "2026-12-14T06:14:16+00:00",
+   "fit": 57,
+   "price": 9000,
+   "hours": 6,
+   "budget": "",
+   "why": "Логотип / фирменный стиль: совпало «лого». Бюджет не указан — цена по ставке, ~6 ч"
+  },
   {
    "id": "3bfc8d83ea4d",
    "title": "Исправление ошибок HTML, CSS и оптимизация загрузки стилей",
@@ -2328,78 +2400,6 @@
    "hours": 12,
    "budget": "",
    "why": "Сайт / лендинг: совпало «html, tilda, интернет-магазин». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "ad7073b45b24",
-   "title": "Реверс-инжиниринг встроенного устройства (Embedded Android 11, ARM, Linux)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531079/revers-injiniring-vstroennogo-ustroystva-embedded-android-11-arm-linux.html",
-   "date": "2026-11-30T17:08:13+00:00",
-   "fit": 67,
-   "price": 60000,
-   "hours": 40,
-   "budget": "",
-   "why": "Приложение: совпало «android». Бюджет не указан — цена по ставке, ~40 ч"
-  },
-  {
-   "id": "cf543cf1d747",
-   "title": "Разработка сайта БФ : Astro/Next.js + headless CMS, эквайринг (ЮKassa/CloudPayments), 152-ФЗ (для всех)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531083/razrabotka-sayta-bf--astro-nextjs--headless-cms-ekvayring-yukassa-cloudpayments-152-fz.html",
-   "date": "2026-11-30T18:40:22+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "e94e540f1eeb",
-   "title": "Настройка формы обратной связи + AMOCRM",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531071/nastroyka-formyi-obratnoy-svyazi--amocrm.html",
-   "date": "2026-11-30T15:54:40+00:00",
-   "fit": 57,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "da6f5e034e4c",
-   "title": "Ищем менеджеров по продажам подписок (для всех)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531056/ischem-menedjerov-po-prodajam-podpisok.html",
-   "date": "2026-11-30T13:50:49+00:00",
-   "fit": 69,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «интернет-магазин, сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "adf0ea3c3601",
-   "title": "Создание сайта визитки",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531068/sozdanie-sayta-vizitki-.html",
-   "date": "2026-11-30T15:34:03+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "294104953df4",
-   "title": "Создание сайта на Тильде в короткие срониц. (Бюджет: 10 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531059/sozdanie-sayta-na-tilde-v-korotkie-sronits.html",
-   "date": "2026-11-30T14:17:05+00:00",
-   "fit": 67,
-   "price": 9500,
-   "hours": 12,
-   "budget": "10 000 ₽",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~10 000 ₽"
   }
  ]
 }
