@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-17T15:10:57.047394+00:00",
+ "updated": "2026-12-17T19:47:28.842214+00:00",
  "orders": [
+  {
+   "id": "926630c44661",
+   "title": "Разработка Telegram-парсера промышленного оборудования с интеграцией в CRM (Python/Django) (Бюджет: 3 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5532815/razrabotka-telegram-parsera-promyishlennogo-oborudovaniya-s-integratsiey-v-crm-python-django.html",
+   "date": "2026-12-17T19:21:04+00:00",
+   "fit": 97,
+   "price": 3000,
+   "hours": 8,
+   "budget": "3 000 ₽",
+   "why": "Парсер / автоматизация: совпало «python, интеграц, парсер». Бюджет клиента ~3 000 ₽"
+  },
+  {
+   "id": "881dfa8ade2a",
+   "title": "Срочный аудит информационной безопасности, рекламных кабинетов и цифровых ресурсов компании (для всех)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5532805/srochnyiy-audit-informatsionnoy-bezopasnosti-reklamnyih-kabinetov-i-tsifrovyih-resursov-kompanii.html",
+   "date": "2026-12-17T19:20:48+00:00",
+   "fit": 69,
+   "price": 12000,
+   "hours": 8,
+   "budget": "",
+   "why": "Парсер / автоматизация: совпало «api, интеграц». Бюджет не указан — цена по ставке, ~8 ч"
+  },
+  {
+   "id": "27154da8ab05",
+   "title": "Сделать модернизацию всего сайта на Bitrix",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5532813/sdelat-modernizatsiyu-vsego-sayta-na-bitrix.html",
+   "date": "2026-12-17T19:21:59+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
   {
    "id": "dae8f7ccd25f",
    "title": "Создание Лендинговой страницы",
@@ -2364,42 +2400,6 @@
    "hours": 12,
    "budget": "",
    "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "5ab9779dd459",
-   "title": "Интернет магазин (Бюджет: 100 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531426/internet-magazin.html",
-   "date": "2026-12-04T07:13:45+00:00",
-   "fit": 57,
-   "price": 95000,
-   "hours": 12,
-   "budget": "100 000 ₽",
-   "why": "Сайт / лендинг: совпало «интернет-магазин». Бюджет клиента ~100 000 ₽"
-  },
-  {
-   "id": "12a17112c45e",
-   "title": "Перестроить модель из Blender в SolidWorks",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531413/perestroit-model-iz-blender-v-solidworks.html",
-   "date": "2026-12-04T06:05:26+00:00",
-   "fit": 57,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «html». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "c95894bedd6a",
-   "title": "Интеграция ComfyUI (генерация и склейка 4K-видео) и доработка анимации/мимики 3D-аватара (Бюджет: 199 990 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531410/integratsiya-comfyui-generatsiya-i-skleyka-4k-video-i-dorabotka-animatsii-mimiki-3d-avatara.html",
-   "date": "2026-12-04T00:27:52+00:00",
-   "fit": 67,
-   "price": 190000,
-   "hours": 8,
-   "budget": "199 990 ₽",
-   "why": "Парсер / автоматизация: совпало «интеграц». Бюджет клиента ~199 990 ₽"
   }
  ]
 }
