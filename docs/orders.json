@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-18T02:42:31.700687+00:00",
+ "updated": "2026-12-18T09:11:47.135637+00:00",
  "orders": [
+  {
+   "id": "54e61ae754c2",
+   "title": "Доработка и автоматизация сайта на WordPress",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5532835/dorabotka-i-avtomatizatsiya-sayta-na-wordpress.html",
+   "date": "2026-12-18T07:48:54+00:00",
+   "fit": 89,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «wordpress, сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "d46f842c541d",
+   "title": "PHP сайт проверка доменов:WHOIS/IP и скорость интернета",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5532843/php-sayt-proverka-domenovwhois-ip-i-skorost-interneta.html",
+   "date": "2026-12-18T08:57:00+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "8874986b1c36",
+   "title": "Поддержка корпоративного сайта центра (Бюджет: 15 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5532837/podderjka-korporativnogo-sayta-tsentra.html",
+   "date": "2026-12-18T08:00:06+00:00",
+   "fit": 67,
+   "price": 14000,
+   "hours": 12,
+   "budget": "15 000 ₽",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~15 000 ₽"
+  },
   {
    "id": "926630c44661",
    "title": "Разработка Telegram-парсера промышленного оборудования с интеграцией в CRM (Python/Django) (Бюджет: 3 000 ₽)",
@@ -2359,42 +2395,6 @@
    "source": "FL.ru",
    "url": "https://www.fl.ru/projects/5531440/razrabotat-dizayn-sayta.html",
    "date": "2026-12-04T09:50:29+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "22738cf4d2a8",
-   "title": "Настройка системы сокращения ссылок и резервного копирования (Бюджет: 30 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531443/nastroyka-sistemyi-sokrascheniya-ssyilok-i-rezervnogo-kopirovaniya.html",
-   "date": "2026-12-04T09:52:41+00:00",
-   "fit": 57,
-   "price": 28500,
-   "hours": 12,
-   "budget": "30 000 ₽",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~30 000 ₽"
-  },
-  {
-   "id": "e3c9742ebe0d",
-   "title": "Повышение конверсии сайта — ищем опытного специалиста (Бюджет: 25 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531430/povyishenie-konversii-sayta--ischem-opyitnogo-spetsialista.html",
-   "date": "2026-12-04T08:08:25+00:00",
-   "fit": 67,
-   "price": 24000,
-   "hours": 12,
-   "budget": "25 000 ₽",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~25 000 ₽"
-  },
-  {
-   "id": "8ac49277552b",
-   "title": "Сайт конструктор",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531429/sayt-konstruktor.html",
-   "date": "2026-12-04T08:08:07+00:00",
    "fit": 67,
    "price": 18000,
    "hours": 12,
