@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-19T19:16:54.027469+00:00",
+ "updated": "2026-12-19T22:19:07.754166+00:00",
  "orders": [
+  {
+   "id": "8bd8749e5caf",
+   "title": "Мобильное приложение (Flutter + Backend + Админка) — городской мультисервис поездок и услуг (MVP)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5532903/mobilnoe-prilojenie-flutter--backend--adminka--gorodskoy-multiservis-poezdok-i-uslug-mvp.html",
+   "date": "2026-12-19T05:54:14+00:00",
+   "fit": 97,
+   "price": 60000,
+   "hours": 40,
+   "budget": "",
+   "why": "Приложение: совпало «flutter, мобильн, приложение». Бюджет не указан — цена по ставке, ~40 ч"
+  },
+  {
+   "id": "970074a68772",
+   "title": "Разработка веб-платформы розыска лизинговой техники (БПЛ) (для всех)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5532931/razrabotka-veb-platformyi-rozyiska-lizingovoy-tehniki-bpl.html",
+   "date": "2026-12-19T12:03:53+00:00",
+   "fit": 69,
+   "price": 60000,
+   "hours": 40,
+   "budget": "",
+   "why": "Приложение: совпало «pwa, мобильн». Бюджет не указан — цена по ставке, ~40 ч"
+  },
+  {
+   "id": "393bc994647a",
+   "title": "Регистрация (Бюджет: 5 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5532919/registratsiya.html",
+   "date": "2026-12-19T09:33:13+00:00",
+   "fit": 57,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
   {
    "id": "aeb637f598d9",
    "title": "UX/UI спортивного приложения на iOS и Android",
@@ -2364,42 +2400,6 @@
    "hours": 6,
    "budget": "1 000 ₽",
    "why": "Логотип / фирменный стиль: совпало «лого, логотип». Бюджет клиента ~1 000 ₽"
-  },
-  {
-   "id": "e5d07770edfd",
-   "title": "Разработать интерфейс с возможностью добавлять правила распознавания транзакций",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531489/razrabotat-interfeys-s-vozmojnostyu-dobavlyat-pravila-raspoznavaniya-tranzaktsiy.html",
-   "date": "2026-12-04T18:19:03+00:00",
-   "fit": 57,
-   "price": 12000,
-   "hours": 8,
-   "budget": "",
-   "why": "Парсер / автоматизация: совпало «python». Бюджет не указан — цена по ставке, ~8 ч"
-  },
-  {
-   "id": "7c9324d75b20",
-   "title": "Скрипт для автоматизации Telegram",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531469/skript-dlya-avtomatizatsii-telegram.html",
-   "date": "2026-12-04T13:21:51+00:00",
-   "fit": 89,
-   "price": 12000,
-   "hours": 8,
-   "budget": "",
-   "why": "Парсер / автоматизация: совпало «автоматизац, скрипт». Бюджет не указан — цена по ставке, ~8 ч"
-  },
-  {
-   "id": "e71901f0b92e",
-   "title": "Ии-автоматизация для косметологии",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531467/ii-avtomatizatsiya-dlya-kosmetologii.html",
-   "date": "2026-12-04T12:34:39+00:00",
-   "fit": 67,
-   "price": 12000,
-   "hours": 8,
-   "budget": "",
-   "why": "Парсер / автоматизация: совпало «автоматизац». Бюджет не указан — цена по ставке, ~8 ч"
   }
  ]
 }
