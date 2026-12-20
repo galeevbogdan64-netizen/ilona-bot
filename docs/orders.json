@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-20T06:34:31.699614+00:00",
+ "updated": "2026-12-20T12:51:06.264810+00:00",
  "orders": [
+  {
+   "id": "8b9305f2c93c",
+   "title": "Сайт Вордпресс, базовые настройки",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5532976/sayt-vordpress-bazovyie-nastroyki.html",
+   "date": "2026-12-20T07:09:50+00:00",
+   "fit": 89,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «вордпресс, сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "e0095e7426ff",
+   "title": "Простой дизайн-проект помещения для ТЦ (25кв.м) (для всех)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5532989/prostoy-dizayn-proekt-pomescheniya-dlya-tts-25kvm.html",
+   "date": "2026-12-20T08:12:49+00:00",
+   "fit": 69,
+   "price": 9000,
+   "hours": 6,
+   "budget": "",
+   "why": "Логотип / фирменный стиль: совпало «лого, логотип». Бюджет не указан — цена по ставке, ~6 ч"
+  },
+  {
+   "id": "930ef70f541e",
+   "title": "Парсер по ключевым словам для соц. сетей и форумов.",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533000/parser-po-klyuchevyim-slovam-dlya-sots-setey-i-forumov.html",
+   "date": "2026-12-20T11:26:32+00:00",
+   "fit": 67,
+   "price": 12000,
+   "hours": 8,
+   "budget": "",
+   "why": "Парсер / автоматизация: совпало «парсер». Бюджет не указан — цена по ставке, ~8 ч"
+  },
+  {
+   "id": "af056931a610",
+   "title": "Ищу людей которые будут искать клиентов для создание сайтов и ТГ ботов даю 50% от выручки (для всех)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5532968/ischu-lyudey-kotoryie-budut-iskat-klientov-dlya-sozdanie-saytov-i-tg-botov-dayu-50-ot-vyiruchki.html",
+   "date": "2026-12-19T23:37:28+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "93fa9f38a679",
+   "title": "Помощь в продвижении продукта (Бюджет: 3 000 ₽, для всех)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5532994/pomosch-v-prodvijenii-produkta.html",
+   "date": "2026-12-20T09:46:58+00:00",
+   "fit": 57,
+   "price": 3000,
+   "hours": 12,
+   "budget": "3 000 ₽",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~3 000 ₽"
+  },
   {
    "id": "8bd8749e5caf",
    "title": "Мобильное приложение (Flutter + Backend + Админка) — городской мультисервис поездок и услуг (MVP)",
@@ -2340,66 +2400,6 @@
    "hours": 12,
    "budget": "",
    "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "0929e0cd6de2",
-   "title": "Раскрутка мини приложения",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531543/raskrutka-mini-prilojeniya-.html",
-   "date": "2026-12-05T10:57:37+00:00",
-   "fit": 57,
-   "price": 60000,
-   "hours": 40,
-   "budget": "",
-   "why": "Приложение: совпало «приложение». Бюджет не указан — цена по ставке, ~40 ч"
-  },
-  {
-   "id": "d616367ae0c1",
-   "title": "Продвижение услуг, рассылка по группам",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531498/prodvijenie-uslug-rassyilka-po-gruppam.html",
-   "date": "2026-12-05T00:07:54+00:00",
-   "fit": 57,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "1fb11be7d8a2",
-   "title": "Разработка Telegram-бота для автоматического поиска лотов на интернет-аукционах",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531477/razrabotka-telegram-bota-dlya-avtomaticheskogo-poiska-lotov-na-internet-auktsionah.html",
-   "date": "2026-12-04T15:14:23+00:00",
-   "fit": 67,
-   "price": 21000,
-   "hours": 14,
-   "budget": "",
-   "why": "Telegram-бот: совпало «telegram-бот». Бюджет не указан — цена по ставке, ~14 ч"
-  },
-  {
-   "id": "ff1b55eb2069",
-   "title": "Аудит сайта (UX / user journeys + SEO и точки роста трафика)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531484/audit-sayta-ux---user-journeys--seo-i-tochki-rosta-trafika.html",
-   "date": "2026-12-04T17:23:28+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "c879d5fe6717",
-   "title": "Логотип пекарни (Бюджет: 1 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531491/logotip-pekarni-.html",
-   "date": "2026-12-04T18:18:55+00:00",
-   "fit": 64,
-   "price": 3000,
-   "hours": 6,
-   "budget": "1 000 ₽",
-   "why": "Логотип / фирменный стиль: совпало «лого, логотип». Бюджет клиента ~1 000 ₽"
   }
  ]
 }
