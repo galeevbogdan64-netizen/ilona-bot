@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-20T17:36:54.488231+00:00",
+ "updated": "2026-12-20T20:43:42.211474+00:00",
  "orders": [
+  {
+   "id": "09be8977f44a",
+   "title": "создание сайта с нуля wordpress woocommerce",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533028/sozdanie-sayta-s-nulya-wordpress-woocommerce.html",
+   "date": "2026-12-20T18:44:32+00:00",
+   "fit": 97,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «woocommerce, wordpress, сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "57ab1d2a32fc",
+   "title": "Скрипт cloudflare",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533013/skript-cloudflare.html",
+   "date": "2026-12-20T14:50:22+00:00",
+   "fit": 79,
+   "price": 12000,
+   "hours": 8,
+   "budget": "",
+   "why": "Парсер / автоматизация: совпало «python, скрипт». Бюджет не указан — цена по ставке, ~8 ч"
+  },
+  {
+   "id": "574981916c31",
+   "title": "Помощь в SEO для сайта в Америке",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533012/pomosch-v-seo-dlya-sayta-v-amerike.html",
+   "date": "2026-12-20T14:31:46+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "4925796b5732",
+   "title": "Оценка сайта и востребованности персонального ИИ-агента (Бюджет: 3 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533002/otsenka-sayta-i-vostrebovannosti-personalnogo-ii-agenta.html",
+   "date": "2026-12-20T13:12:24+00:00",
+   "fit": 67,
+   "price": 3000,
+   "hours": 12,
+   "budget": "3 000 ₽",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~3 000 ₽"
+  },
   {
    "id": "8b9305f2c93c",
    "title": "Сайт Вордпресс, базовые настройки",
@@ -2352,54 +2400,6 @@
    "hours": 40,
    "budget": "",
    "why": "Приложение: совпало «мобильн, приложение». Бюджет не указан — цена по ставке, ~40 ч"
-  },
-  {
-   "id": "e52001d22428",
-   "title": "Разработка конверсионного лендинга (под ключ) для партнера туристического клуба",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531547/razrabotka-konversionnogo-lendinga-pod-klyuch-dlya-partnera-turisticheskogo-kluba-.html",
-   "date": "2026-12-05T11:57:08+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «лендинг». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "6338c0c860d4",
-   "title": "Безопасность сайт при вайб кодинге",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531528/bezopasnost-sayt-pri-vayb-kodinge.html",
-   "date": "2026-12-05T08:07:18+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "c32360be224c",
-   "title": "Техническое задание на доработку сайта",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531501/tehnicheskoe-zadanie-na-dorabotku-sayta-.html",
-   "date": "2026-12-05T06:02:49+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "730d934dacd1",
-   "title": "Интернет маркетолог",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531544/internet-marketolog.html",
-   "date": "2026-12-05T11:07:16+00:00",
-   "fit": 57,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
   }
  ]
 }
