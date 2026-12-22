@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-21T22:12:57.178323+00:00",
+ "updated": "2026-12-22T03:22:23.283885+00:00",
  "orders": [
+  {
+   "id": "c31f91d510b6",
+   "title": "Высокая нагрузка на сайте",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533125/vyisokaya-nagruzka-na-sayte-.html",
+   "date": "2026-12-21T17:44:22+00:00",
+   "fit": 79,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «wordpress, сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "d8ff07b3ca01",
+   "title": "Доступность Mini App в разных сетях и сбои видеосвязи WebRTC / LiveKit",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533088/dostupnost-mini-app-v-raznyih-setyah-i-sboi-videosvyazi-webrtc---livekit.html",
+   "date": "2026-12-21T10:56:32+00:00",
+   "fit": 67,
+   "price": 21000,
+   "hours": 14,
+   "budget": "",
+   "why": "Telegram-бот: совпало «mini app». Бюджет не указан — цена по ставке, ~14 ч"
+  },
+  {
+   "id": "9d69824145b6",
+   "title": "Доработка сайта",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533127/dorabotka-sayta.html",
+   "date": "2026-12-21T18:01:58+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "5b6fdf9da9ad",
+   "title": "Разработка веб-приложения «Дашборд продаж» (учет товаров, выручки и аналитика) по готовому прототипу",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533138/razrabotka-veb-prilojeniya-dashbord-prodaj-uchet-tovarov-vyiruchki-i-analitika-po-gotovomu-prototipu.html",
+   "date": "2026-12-21T20:33:05+00:00",
+   "fit": 57,
+   "price": 60000,
+   "hours": 40,
+   "budget": "",
+   "why": "Приложение: совпало «приложение». Бюджет не указан — цена по ставке, ~40 ч"
+  },
+  {
+   "id": "f765bb7095a4",
+   "title": "Специалист по GEO-продвижению — видимость в ответах ИИ",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533117/spetsialist-po-geo-prodvijeniyu--vidimost-v-otvetah-ii.html",
+   "date": "2026-12-21T15:46:19+00:00",
+   "fit": 57,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «интернет-магазин». Бюджет не указан — цена по ставке, ~12 ч"
+  },
   {
    "id": "189e7b0f1abd",
    "title": "Разработка для новой компании лендинг сайта, страниц компании в соцсетях, продвижение и реклама",
@@ -2340,66 +2400,6 @@
    "hours": 12,
    "budget": "",
    "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "64e64e95c25a",
-   "title": "редизайн/реинжиниринг сайта",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531763/redizayn-reinjiniring-sayta.html",
-   "date": "2026-12-07T15:34:50+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "b2d8d765788b",
-   "title": "Разработка B2B-сайта завода термоматов на Flexbe",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531732/razrabotka-b2b-sayta-zavoda-termomatov-na-flexbe.html",
-   "date": "2026-12-07T13:54:34+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "7d414a1b02f6",
-   "title": "Парсер сайтов (Бюджет: 3 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531700/parser-saytov.html",
-   "date": "2026-12-07T08:24:31+00:00",
-   "fit": 67,
-   "price": 3000,
-   "hours": 12,
-   "budget": "3 000 ₽",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~3 000 ₽"
-  },
-  {
-   "id": "7f81a7481659",
-   "title": "Тестирование браузерной детективной игры: прохождение, сюжетная логика и баги",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531780/testirovanie-brauzernoy-detektivnoy-igryi-prohojdenie-syujetnaya-logika-i-bagi.html",
-   "date": "2026-12-07T20:11:48+00:00",
-   "fit": 57,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "d82adde300df",
-   "title": "UX/QA-аудит игры: прогресс по тропам, забеги и развитие",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531746/ux-qa-audit-igryi-progress-po-tropam-zabegi-i-razvitie.html",
-   "date": "2026-12-07T12:59:50+00:00",
-   "fit": 57,
-   "price": 60000,
-   "hours": 40,
-   "budget": "",
-   "why": "Приложение: совпало «мобильн». Бюджет не указан — цена по ставке, ~40 ч"
   }
  ]
 }
