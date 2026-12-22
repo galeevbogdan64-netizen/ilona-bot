@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-22T17:51:05.292390+00:00",
+ "updated": "2026-12-22T22:45:45.455144+00:00",
  "orders": [
+  {
+   "id": "e3a314062e1a",
+   "title": "Разработка сайта зоопарка под ключ (Бюджет: 20 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533230/razrabotka-sayta-zooparka-pod-klyuch.html",
+   "date": "2026-12-22T18:38:29+00:00",
+   "fit": 79,
+   "price": 19000,
+   "hours": 12,
+   "budget": "20 000 ₽",
+   "why": "Сайт / лендинг: совпало «вёрстк, сайт». Бюджет клиента ~20 000 ₽"
+  },
+  {
+   "id": "42e8557d9f68",
+   "title": "Аудит пользовательского опыта действующего сайта (Бюджет: 58 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533235/audit-polzovatelskogo-opyita-deystvuyuschego-sayta.html",
+   "date": "2026-12-22T19:21:13+00:00",
+   "fit": 67,
+   "price": 55000,
+   "hours": 12,
+   "budget": "58 000 ₽",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~58 000 ₽"
+  },
+  {
+   "id": "037bb5a17800",
+   "title": "SEO и тех поддержка сайта института на Битриксе (Бюджет: 20 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533228/seo-i-teh-podderjka-sayta-instituta-na-bitrikse.html",
+   "date": "2026-12-22T18:38:48+00:00",
+   "fit": 67,
+   "price": 19000,
+   "hours": 12,
+   "budget": "20 000 ₽",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~20 000 ₽"
+  },
   {
    "id": "96b1b45a59b2",
    "title": "Ищем человека для работы с контентом интернет магазина (Бюджет: 67 000 ₽)",
@@ -2364,42 +2400,6 @@
    "hours": 12,
    "budget": "",
    "why": "Сайт / лендинг: совпало «лендинг, сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "d6ec03ab8cdc",
-   "title": "Сделать эдит про приложение",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531910/sdelat-edit-pro-prilojenie.html",
-   "date": "2026-12-09T05:30:29+00:00",
-   "fit": 67,
-   "price": 60000,
-   "hours": 40,
-   "budget": "",
-   "why": "Приложение: совпало «приложение». Бюджет не указан — цена по ставке, ~40 ч"
-  },
-  {
-   "id": "e76754072587",
-   "title": "Создание рп проекта для мобильных устройств и пк",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531908/sozdanie-rp-proekta-dlya-mobilnyih-ustroystv-i-pk-.html",
-   "date": "2026-12-09T05:03:10+00:00",
-   "fit": 67,
-   "price": 60000,
-   "hours": 40,
-   "budget": "",
-   "why": "Приложение: совпало «мобильн». Бюджет не указан — цена по ставке, ~40 ч"
-  },
-  {
-   "id": "a80fc7cd650a",
-   "title": "Создать одностраничный сайт на Tilda по ТЗ (Бюджет: 4 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531841/sozdat-odnostranichnyiy-sayt-na-tilda-po-tz.html",
-   "date": "2026-12-08T11:35:03+00:00",
-   "fit": 97,
-   "price": 4000,
-   "hours": 12,
-   "budget": "4 000 ₽",
-   "why": "Сайт / лендинг: совпало «tilda, одностраничн, сайт». Бюджет клиента ~4 000 ₽"
   }
  ]
 }
