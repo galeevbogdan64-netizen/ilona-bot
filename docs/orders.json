@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-23T10:23:46.742974+00:00",
+ "updated": "2026-12-23T17:32:48.685696+00:00",
  "orders": [
+  {
+   "id": "1b979605a525",
+   "title": "Создать функционал самостоятельной загрузки, редактирования и публикации готовых HTML-лендингов.",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533328/sozdat-funktsional-samostoyatelnoy-zagruzki-redaktirovaniya-i-publikatsii-gotovyih-html-lendingov.html",
+   "date": "2026-12-23T15:38:54+00:00",
+   "fit": 97,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «html, лендинг, сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "1bf8ffb511ef",
+   "title": "debugging WP сайта + landing (для всех)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533330/debugging-wp--sayta--landing.html",
+   "date": "2026-12-23T15:50:20+00:00",
+   "fit": 89,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «landing, сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "4d22ef317a70",
+   "title": "Создание логотипа для компании про видеоигры",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533323/-sozdanie-logotipa-dlya-kompanii-pro-videoigryi.html",
+   "date": "2026-12-23T14:29:53+00:00",
+   "fit": 89,
+   "price": 9000,
+   "hours": 6,
+   "budget": "",
+   "why": "Логотип / фирменный стиль: совпало «лого, логотип». Бюджет не указан — цена по ставке, ~6 ч"
+  },
+  {
+   "id": "eaa3026c7e24",
+   "title": "Сайт на Тильде для задания в университете (Бюджет: 3 500 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533301/sayt-na-tilde-dlya-zadaniya-v-universitete.html",
+   "date": "2026-12-23T11:47:48+00:00",
+   "fit": 79,
+   "price": 3500,
+   "hours": 12,
+   "budget": "3 500 ₽",
+   "why": "Сайт / лендинг: совпало «tilda, сайт». Бюджет клиента ~3 500 ₽"
+  },
+  {
+   "id": "1376d79642cb",
+   "title": "Дизайн упаковки",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533300/dizayn-upakovki.html",
+   "date": "2026-12-23T11:39:50+00:00",
+   "fit": 69,
+   "price": 9000,
+   "hours": 6,
+   "budget": "",
+   "why": "Логотип / фирменный стиль: совпало «лого, логотип». Бюджет не указан — цена по ставке, ~6 ч"
+  },
+  {
+   "id": "a937b5f72723",
+   "title": "Контент менеджер сайта на Битрикс (Бюджет: 5 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533289/kontent-menedjer-sayta-na-bitriks-.html",
+   "date": "2026-12-23T10:28:17+00:00",
+   "fit": 67,
+   "price": 5000,
+   "hours": 12,
+   "budget": "5 000 ₽",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~5 000 ₽"
+  },
+  {
+   "id": "89dc2094dd9e",
+   "title": "Backend-разработчик: доработка API и ЛК для PWA на Node.js/Fastify/PostgreSQL",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533304/backend-razrabotchik-dorabotka-api-i-lk-dlya-pwa-na-nodejs-fastify-postgresql.html",
+   "date": "2026-12-23T11:59:11+00:00",
+   "fit": 57,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "bb09d01b059e",
+   "title": "Рекламный ролик в ВК от блогера (для всех)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533299/reklamnyiy-rolik-v-vk-ot-blogera.html",
+   "date": "2026-12-23T11:29:43+00:00",
+   "fit": 57,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
   {
    "id": "1a961a370004",
    "title": "Вакансия: Разработчик ИИ-агентов / Специалист по автоматизации (n8n, Python, API Kaspi.kz)",
@@ -2304,102 +2400,6 @@
    "hours": 12,
    "budget": "",
    "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "f895cc0d3dda",
-   "title": "Настройка СЕО + GEO для компании по разработке",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532031/nastroyka-seo--geo-dlya-kompanii-po-razrabotke.html",
-   "date": "2026-12-10T05:17:18+00:00",
-   "fit": 57,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "2d22e09fe38d",
-   "title": "Front-end разработчик для автомобильного сайта - фронт (HTML5, CSS3, JS, jQuery, Angular, Vue, PHP7) (Бюджет: 30 000 ₽, для всех)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5384118/front-end-razrabotchik-dlya-avtomobilnogo-sayta---front-html5-css3-js-jquery-angular-vue-php7.html",
-   "date": "2026-12-09T10:41:57+00:00",
-   "fit": 97,
-   "price": 28500,
-   "hours": 12,
-   "budget": "30 000 ₽",
-   "why": "Сайт / лендинг: совпало «css, html, верстк, лендинг». Бюджет клиента ~30 000 ₽"
-  },
-  {
-   "id": "9a88b007687a",
-   "title": "Внести правки в интернет-магазине WooCommerce - 1 этап",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531953/vnesti-pravki-v-internet-magazine-woocommerce---1-etap.html",
-   "date": "2026-12-09T11:46:33+00:00",
-   "fit": 97,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «woocommerce, доработать сайт, интернет-магазин, сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "e09ce31d68dc",
-   "title": "доработка сайта по 152-ФЗ (6 мелких правок)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531970/dorabotka-sayta-po-152-fz-6-melkih-pravok.html",
-   "date": "2026-12-09T13:43:45+00:00",
-   "fit": 91,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «html, сайт, сайт-визитк». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "5df275a18532",
-   "title": "Сайт на WordPress",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531950/sayt-na-wordpress.html",
-   "date": "2026-12-09T11:20:57+00:00",
-   "fit": 89,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «wordpress, сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "8ff54e57e51d",
-   "title": "Сайт на Тильда",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531933/sayt-na-tilda.html",
-   "date": "2026-12-09T09:53:42+00:00",
-   "fit": 89,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт, тильда». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "51518e7dec60",
-   "title": "Создать лендинг юридической тематики",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531983/sozdat-lending-yuridicheskoy-tematiki.html",
-   "date": "2026-12-09T15:09:57+00:00",
-   "fit": 79,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «лендинг, сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "536c7ee66036",
-   "title": "Перевести сайт с редакции «Старт» на редакцию «Малый бизнес»",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5531921/perevesti-sayt-s-redaktsii-start-na-redaktsiyu-malyiy-biznes.html",
-   "date": "2026-12-09T08:31:04+00:00",
-   "fit": 79,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «интернет-магазин, сайт». Бюджет не указан — цена по ставке, ~12 ч"
   }
  ]
 }
