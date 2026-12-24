@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-24T17:02:56.780034+00:00",
+ "updated": "2026-12-24T22:01:52.485465+00:00",
  "orders": [
+  {
+   "id": "42c032199ef2",
+   "title": "Настройка сайта",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533464/nastroyka-sayta.html",
+   "date": "2026-12-24T21:42:50+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "4e77923a5ed5",
+   "title": "Нужен сайт для МЛМ маркетинга (сетевой маркетинг)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533446/nujen-sayt-dlya-mlm-marketinga-setevoy-marketing.html",
+   "date": "2026-12-24T18:22:05+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "cab294a0802c",
+   "title": "Апгрейд сайта с Drupal 10.6.24 на Drupal 11.5 (Бюджет: 13 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533444/apgreyd-sayta-s-drupal-10624-na-drupal-115.html",
+   "date": "2026-12-24T18:21:55+00:00",
+   "fit": 67,
+   "price": 12500,
+   "hours": 12,
+   "budget": "13 000 ₽",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~13 000 ₽"
+  },
+  {
+   "id": "de9893de3264",
+   "title": "Текст для сайта",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533450/-tekst-dlya-sayta.html",
+   "date": "2026-12-24T18:21:07+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
   {
    "id": "ebbe8c0b2117",
    "title": "Офлайн-сканер оптического кода для Android (OpenCV) (Бюджет: 40 000 ₽)",
@@ -2352,54 +2400,6 @@
    "hours": 12,
    "budget": "",
    "why": "Сайт / лендинг: совпало «лендинг». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "5d8f75fbead2",
-   "title": "Сделать клон сайта на Wordpress (для всех)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532132/sdelat-klon-sayta-na-wordpress.html",
-   "date": "2026-12-11T04:00:26+00:00",
-   "fit": 89,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «wordpress, сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "aa9e625a944d",
-   "title": "Брендинг и фирменный стиль для веб-сервиса (Бюджет: 25 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532120/brending-i-firmennyiy-stil-dlya-veb-servisa-.html",
-   "date": "2026-12-10T20:10:18+00:00",
-   "fit": 79,
-   "price": 24000,
-   "hours": 6,
-   "budget": "25 000 ₽",
-   "why": "Логотип / фирменный стиль: совпало «айдентик, фирменный стиль». Бюджет клиента ~25 000 ₽"
-  },
-  {
-   "id": "89dddf267df3",
-   "title": "Создание интерактивной формы на сайте",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532114/sozdanie-interaktivnoy-formyi-na-sayte.html",
-   "date": "2026-12-10T20:07:06+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "529088acb048",
-   "title": "SEO аудит/оптимизация сайта",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5521600/seo-audit-optimizatsiya-sayta-.html",
-   "date": "2026-12-10T14:32:35+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
   }
  ]
 }
