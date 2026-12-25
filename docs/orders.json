@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-25T09:31:10.832123+00:00",
+ "updated": "2026-12-25T16:50:13.544653+00:00",
  "orders": [
+  {
+   "id": "f8b976e1e609",
+   "title": "SEO-продвижение финансовой компании под ключ (WordPress)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533496/seo-prodvijenie-finansovoy-kompanii-pod-klyuch-wordpress.html",
+   "date": "2026-12-25T12:08:43+00:00",
+   "fit": 79,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «wordpress, сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "351e91975deb",
+   "title": "Требуется создать парсер вакансий",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533513/trebuetsya-sozdat-parser-vakansiy-.html",
+   "date": "2026-12-25T14:23:08+00:00",
+   "fit": 67,
+   "price": 12000,
+   "hours": 8,
+   "budget": "",
+   "why": "Парсер / автоматизация: совпало «парсер». Бюджет не указан — цена по ставке, ~8 ч"
+  },
+  {
+   "id": "5aa793adf709",
+   "title": "Ищем дизайнера для разработки и верстки каталога продукции",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533502/ischem-dizaynera-dlya-razrabotki-i-verstki-kataloga-produktsii.html",
+   "date": "2026-12-25T13:26:28+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «верстк». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "1178858b0a23",
+   "title": "Настройка контекстной рекламы для сайта услуг",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533479/nastroyka-kontekstnoy-reklamyi-dlya-sayta-uslug.html",
+   "date": "2026-12-25T07:58:08+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "602bf7ab5549",
+   "title": "Удаленная настройка Мак Бука",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533497/udalennaya-nastroyka-mak-buka.html",
+   "date": "2026-12-25T12:17:36+00:00",
+   "fit": 57,
+   "price": 60000,
+   "hours": 40,
+   "budget": "",
+   "why": "Приложение: совпало «приложение». Бюджет не указан — цена по ставке, ~40 ч"
+  },
   {
    "id": "42c032199ef2",
    "title": "Настройка сайта",
@@ -2340,66 +2400,6 @@
    "hours": 6,
    "budget": "1 000 ₽",
    "why": "Логотип / фирменный стиль: совпало «лого, логотип». Бюджет клиента ~1 000 ₽"
-  },
-  {
-   "id": "0d71c017e5d9",
-   "title": "Нужен программист на написание мессенджера, дешево",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532225/nujen-programmist-na-napisanie-messendjera-deshevo.html",
-   "date": "2026-12-11T23:04:18+00:00",
-   "fit": 57,
-   "price": 60000,
-   "hours": 40,
-   "budget": "",
-   "why": "Приложение: совпало «android». Бюджет не указан — цена по ставке, ~40 ч"
-  },
-  {
-   "id": "fd6ebb9b65e9",
-   "title": "Доработка CRM-системы на PHP, интеграция MAX и ИИ (Бюджет: 3 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532162/dorabotka-crm-sistemyi-na-php-integratsiya-max-i-ii.html",
-   "date": "2026-12-11T09:45:39+00:00",
-   "fit": 57,
-   "price": 3000,
-   "hours": 12,
-   "budget": "3 000 ₽",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~3 000 ₽"
-  },
-  {
-   "id": "1a5b1f52f1c6",
-   "title": "Редактирование фото с сохранением качества",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532251/redaktirovanie-foto-s-sohraneniem-kachestva-.html",
-   "date": "2026-12-12T09:02:53+00:00",
-   "fit": 57,
-   "price": 9000,
-   "hours": 6,
-   "budget": "",
-   "why": "Логотип / фирменный стиль: совпало «лого». Бюджет не указан — цена по ставке, ~6 ч"
-  },
-  {
-   "id": "048e3db85ebe",
-   "title": "Настройка контекстной рекламы для нишевого проекта по модульным зданиям (Бюджет: 35 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532200/nastroyka-kontekstnoy-reklamyi-dlya-nishevogo-proekta-po-modulnyim-zdaniyam.html",
-   "date": "2026-12-11T14:13:10+00:00",
-   "fit": 57,
-   "price": 33000,
-   "hours": 12,
-   "budget": "35 000 ₽",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~35 000 ₽"
-  },
-  {
-   "id": "233c263ca5ce",
-   "title": "Яндекс Директ - остекление, отделка, ремонту балконов в Краснодаре",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532183/yandeks-direkt---osteklenie-otdelka-remontu-balkonov-v-krasnodare.html",
-   "date": "2026-12-11T12:37:18+00:00",
-   "fit": 57,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «лендинг». Бюджет не указан — цена по ставке, ~12 ч"
   }
  ]
 }
