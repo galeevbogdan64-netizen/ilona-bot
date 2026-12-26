@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-26T08:47:05.763367+00:00",
+ "updated": "2026-12-26T15:32:05.597014+00:00",
  "orders": [
+  {
+   "id": "f339bb975916",
+   "title": "Разработка одностраничного сайта на WordPress (Бюджет: 25 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533561/razrabotka-odnostranichnogo-sayta-na-wordpress.html",
+   "date": "2026-12-26T11:01:45+00:00",
+   "fit": 97,
+   "price": 24000,
+   "hours": 12,
+   "budget": "25 000 ₽",
+   "why": "Сайт / лендинг: совпало «wordpress, лендинг, одностраничн, сайт». Бюджет клиента ~25 000 ₽"
+  },
+  {
+   "id": "84583f8ba061",
+   "title": "GPS навигатор со всеми знаками на автозимниках",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533569/gps-navigator-so-vsemi-znakami-na-avtozimnikah.html",
+   "date": "2026-12-26T12:54:48+00:00",
+   "fit": 69,
+   "price": 60000,
+   "hours": 40,
+   "budget": "",
+   "why": "Приложение: совпало «мобильн, приложение». Бюджет не указан — цена по ставке, ~40 ч"
+  },
+  {
+   "id": "c0be29a29a20",
+   "title": "Сайт для коллегии адвокатов. Привлечение клиентов и адвокатов",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533575/sayt-dlya-kollegii-advokatov-privlechenie-klientov-i-advokatov.html",
+   "date": "2026-12-26T13:53:19+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "4b15e8480fe4",
+   "title": "Разработать приложение (Бюджет: 90 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533558/razrabotat-prilojenie.html",
+   "date": "2026-12-26T09:53:06+00:00",
+   "fit": 67,
+   "price": 85500,
+   "hours": 40,
+   "budget": "90 000 ₽",
+   "why": "Приложение: совпало «приложение». Бюджет клиента ~90 000 ₽"
+  },
+  {
+   "id": "bb5856efa4c5",
+   "title": "Создать чекер",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533567/sozdat-cheker-.html",
+   "date": "2026-12-26T12:54:33+00:00",
+   "fit": 57,
+   "price": 12000,
+   "hours": 8,
+   "budget": "",
+   "why": "Парсер / автоматизация: совпало «api». Бюджет не указан — цена по ставке, ~8 ч"
+  },
+  {
+   "id": "09af03cb492c",
+   "title": "Таргетолог ВКонтакте в нише фриланса (Бюджет: 4 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533568/targetolog-vkontakte-v-nishe-frilansa.html",
+   "date": "2026-12-26T12:55:02+00:00",
+   "fit": 57,
+   "price": 4000,
+   "hours": 6,
+   "budget": "4 000 ₽",
+   "why": "Логотип / фирменный стиль: совпало «фирменный стиль». Бюджет клиента ~4 000 ₽"
+  },
   {
    "id": "adaaeeb1a7fd",
    "title": "Сайт визитка. Одной страничкой. Без Флеш графики.",
@@ -2328,78 +2400,6 @@
    "hours": 14,
    "budget": "",
    "why": "Telegram-бот: совпало «telegram-бот». Бюджет не указан — цена по ставке, ~14 ч"
-  },
-  {
-   "id": "e6bce5d4e028",
-   "title": "Обновление и разработка дизайна страницы сайта",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532345/obnovlenie-i-razrabotka-dizayna-stranitsyi-sayta.html",
-   "date": "2026-12-13T13:59:55+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "c3292e2c1b5b",
-   "title": "Пройти стажировку онлайн курса. Логопеда.",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532324/proyti-stajirovku-onlayn-kursa-logopeda-.html",
-   "date": "2026-12-13T11:07:09+00:00",
-   "fit": 67,
-   "price": 9000,
-   "hours": 6,
-   "budget": "",
-   "why": "Логотип / фирменный стиль: совпало «лого». Бюджет не указан — цена по ставке, ~6 ч"
-  },
-  {
-   "id": "f1157b56e261",
-   "title": "Лендинг для сбора информации",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532314/lending-dlya-sbora-informatsii.html",
-   "date": "2026-12-13T09:01:34+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «лендинг». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "1a95a1b5f080",
-   "title": "Написание исторической статьи о ремёслах дьяковской культуры",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532340/napisanie-istoricheskoy-stati-o-remslah-dyakovskoy-kulturyi.html",
-   "date": "2026-12-13T13:33:32+00:00",
-   "fit": 57,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "6651e75789a7",
-   "title": "Создать поведенческий софт для Android через Ads.",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532290/sozdat-povedencheskiy-soft-dlya-android-cherez-ads.html",
-   "date": "2026-12-12T20:52:40+00:00",
-   "fit": 67,
-   "price": 60000,
-   "hours": 40,
-   "budget": "",
-   "why": "Приложение: совпало «android». Бюджет не указан — цена по ставке, ~40 ч"
-  },
-  {
-   "id": "c3d0bf0cdb0f",
-   "title": "Кросс-платформенное мобильное и web-приложение",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532169/kross-platformennoe-mobilnoe-i-web-prilojenie.html",
-   "date": "2026-12-11T10:31:48+00:00",
-   "fit": 97,
-   "price": 60000,
-   "hours": 40,
-   "budget": "",
-   "why": "Приложение: совпало «ios, мобильн, приложение». Бюджет не указан — цена по ставке, ~40 ч"
   }
  ]
 }
