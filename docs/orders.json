@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-27T02:50:12.486032+00:00",
+ "updated": "2026-12-27T09:50:48.439224+00:00",
  "orders": [
+  {
+   "id": "2ea17bc0b605",
+   "title": "Лендинг страница для резорта",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533614/lending-stranitsa-dlya-rezorta.html",
+   "date": "2026-12-27T07:02:33+00:00",
+   "fit": 79,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «лендинг, сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "a22a8c9bda5b",
+   "title": "Требуется опытный iOS разработчик со знанием objective-c",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533596/trebuetsya-opyitnyiy-ios-razrabotchik-so-znaniem-objective-c.html",
+   "date": "2026-12-26T23:19:09+00:00",
+   "fit": 67,
+   "price": 60000,
+   "hours": 40,
+   "budget": "",
+   "why": "Приложение: совпало «ios». Бюджет не указан — цена по ставке, ~40 ч"
+  },
+  {
+   "id": "f8f618b9c1ae",
+   "title": "Сделать шарж (Бюджет: 3 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533620/sdelat-sharj.html",
+   "date": "2026-12-27T09:35:52+00:00",
+   "fit": 57,
+   "price": 3000,
+   "hours": 12,
+   "budget": "3 000 ₽",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~3 000 ₽"
+  },
+  {
+   "id": "261e30118d38",
+   "title": "Аудит существующего Яндекс Директа в конкурентной нише (для всех)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533618/audit-suschestvuyuschego-yandeks-direkta-v-konkurentnoy-nishe.html",
+   "date": "2026-12-27T08:56:48+00:00",
+   "fit": 57,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "245e5cc780b9",
+   "title": "Яндекс Директ для ИИ-сервисов — настройка, запуск и ведение до первого отчёта",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533609/yandeks-direkt-dlya-ii-servisov--nastroyka-zapusk-i-vedenie-do-pervogo-otchta.html",
+   "date": "2026-12-27T07:01:48+00:00",
+   "fit": 57,
+   "price": 9000,
+   "hours": 6,
+   "budget": "",
+   "why": "Логотип / фирменный стиль: совпало «лого». Бюджет не указан — цена по ставке, ~6 ч"
+  },
+  {
+   "id": "1512307bdd40",
+   "title": "Привязать блок с видео к скролингу мышью (Бюджет: 4 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533612/privyazat-blok-s-video-k-skrolingu-myishyu.html",
+   "date": "2026-12-27T06:11:39+00:00",
+   "fit": 57,
+   "price": 4000,
+   "hours": 40,
+   "budget": "4 000 ₽",
+   "why": "Приложение: совпало «мобильн». Бюджет клиента ~4 000 ₽"
+  },
   {
    "id": "77e4a3526455",
    "title": "Видеоклип кавер ИИ (вариант 2) (для всех)",
@@ -2328,78 +2400,6 @@
    "hours": 8,
    "budget": "",
    "why": "Парсер / автоматизация: совпало «api». Бюджет не указан — цена по ставке, ~8 ч"
-  },
-  {
-   "id": "5b8a9216ce5a",
-   "title": "Сформировать уточненную декларацию ИП УСН Доход",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532381/sformirovat-utochnennuyu-deklaratsiyu-ip-usn-dohod.html",
-   "date": "2026-12-14T06:14:16+00:00",
-   "fit": 57,
-   "price": 9000,
-   "hours": 6,
-   "budget": "",
-   "why": "Логотип / фирменный стиль: совпало «лого». Бюджет не указан — цена по ставке, ~6 ч"
-  },
-  {
-   "id": "3bfc8d83ea4d",
-   "title": "Исправление ошибок HTML, CSS и оптимизация загрузки стилей",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532329/ispravlenie-oshibok-html-css-i-optimizatsiya-zagruzki-stiley.html",
-   "date": "2026-12-13T12:00:16+00:00",
-   "fit": 97,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «css, html, сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "4a4ccf0cab99",
-   "title": "Верстка главной страницы WordPress по готовому макету Figma (для всех)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532317/verstka-glavnoy-stranitsyi-wordpress-po-gotovomu-maketu-figma.html",
-   "date": "2026-12-13T09:49:35+00:00",
-   "fit": 97,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «wordpress, верстк, сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "2b74df21601a",
-   "title": "Доработка существующего Python-скрипта",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532312/dorabotka-suschestvuyuschego-python-skripta.html",
-   "date": "2026-12-13T08:13:25+00:00",
-   "fit": 89,
-   "price": 12000,
-   "hours": 8,
-   "budget": "",
-   "why": "Парсер / автоматизация: совпало «python, скрипт». Бюджет не указан — цена по ставке, ~8 ч"
-  },
-  {
-   "id": "9c3f47a96724",
-   "title": "Парсинг сайта",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532320/parsing-sayta.html",
-   "date": "2026-12-13T10:34:40+00:00",
-   "fit": 79,
-   "price": 12000,
-   "hours": 8,
-   "budget": "",
-   "why": "Парсер / автоматизация: совпало «парсер, парсинг». Бюджет не указан — цена по ставке, ~8 ч"
-  },
-  {
-   "id": "e7ceb353d0fb",
-   "title": "Обновить CMS ocstore с версии 2.3 на 3.0 , перенести контент, установить шаблон и фильтры.",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532294/obnovit--cms-ocstore-s-versii-23-na-30--perenesti-kontent-ustanovit-shablon-i-filtryi-.html",
-   "date": "2026-12-13T06:12:45+00:00",
-   "fit": 69,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «интернет-магазин, сайт». Бюджет не указан — цена по ставке, ~12 ч"
   }
  ]
 }
