@@ -1,6 +1,90 @@
 {
- "updated": "2026-12-28T01:20:15.570825+00:00",
+ "updated": "2026-12-28T08:22:24.092558+00:00",
  "orders": [
+  {
+   "id": "48a894a172d7",
+   "title": "Разработка Интернет-магазин кабеля на WordPress: каталог, фильтры, синхронизация с УНФ",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533676/razrabotka-internet-magazin-kabelya-na-wordpress-katalog-filtryi-sinhronizatsiya-s-unf.html",
+   "date": "2026-12-28T06:23:18+00:00",
+   "fit": 97,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «woocommerce, wordpress, интернет-магазин, сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "334603a9d7a8",
+   "title": "Обновление фирменного логотипа для компании",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533672/obnovlenie-firmennogo-logotipa-dlya-kompanii.html",
+   "date": "2026-12-28T06:04:53+00:00",
+   "fit": 89,
+   "price": 9000,
+   "hours": 6,
+   "budget": "",
+   "why": "Логотип / фирменный стиль: совпало «лого, логотип». Бюджет не указан — цена по ставке, ~6 ч"
+  },
+  {
+   "id": "4f339374afe2",
+   "title": "Сайт спортивных соревнований",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533668/sayt-sportivnyih-sorevnovaniy.html",
+   "date": "2026-12-28T01:39:10+00:00",
+   "fit": 69,
+   "price": 60000,
+   "hours": 40,
+   "budget": "",
+   "why": "Приложение: совпало «мобильн, приложение». Бюджет не указан — цена по ставке, ~40 ч"
+  },
+  {
+   "id": "80f918e16bcd",
+   "title": "Мобильный лендинг для трёх моделей мангалов",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533659/mobilnyiy-lending-dlya-trh-modeley-mangalov.html",
+   "date": "2026-12-28T06:13:51+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «лендинг». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "a885504472fd",
+   "title": "ИИ-помощник для подбора комплекта товаров на сайте",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533658/ii-pomoschnik-dlya-podbora-komplekta-tovarov-na-sayte.html",
+   "date": "2026-12-28T06:12:42+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "2d29524945cc",
+   "title": "Спарсить и наполнить маректплейс товаров и услуг 200 стран",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533669/sparsit-i-napolnit-marektpleys-tovarov-i-uslug-200-stran.html",
+   "date": "2026-12-28T06:14:57+00:00",
+   "fit": 57,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "90a430f7bb74",
+   "title": "Нужно искать клиентов на аренду жилья и авто в Дубае и в др странах",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533680/nujno-iskat-klientov-na-arendu-jilya-i-avto-v-dubae-i-v-dr-stranah.html",
+   "date": "2026-12-28T06:51:32+00:00",
+   "fit": 57,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
   {
    "id": "7f4fa132da1d",
    "title": "Системный администратор, программист",
@@ -2316,90 +2400,6 @@
    "hours": 40,
    "budget": "",
    "why": "Приложение: совпало «ios». Бюджет не указан — цена по ставке, ~40 ч"
-  },
-  {
-   "id": "3ec202e2ba71",
-   "title": "Разработать макет дизайна сайта (Бюджет: 30 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532427/razrabotat-maket-dizayna-sayta.html",
-   "date": "2026-12-14T11:47:16+00:00",
-   "fit": 67,
-   "price": 28500,
-   "hours": 12,
-   "budget": "30 000 ₽",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~30 000 ₽"
-  },
-  {
-   "id": "4e3de30cc15a",
-   "title": "Настройка интеграций и перенос данных из одной CRM в другую (Бюджет: 30 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532411/nastroyka-integratsiy-i-perenos-dannyih-iz-odnoy-crm-v-druguyu-.html",
-   "date": "2026-12-14T09:52:50+00:00",
-   "fit": 67,
-   "price": 28500,
-   "hours": 8,
-   "budget": "30 000 ₽",
-   "why": "Парсер / автоматизация: совпало «интеграц». Бюджет клиента ~30 000 ₽"
-  },
-  {
-   "id": "b112a0ef2bd8",
-   "title": "сайт визитка для продажи франшизы",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532409/sayt-vizitka-dlya-prodaji-franshizyi.html",
-   "date": "2026-12-14T09:41:08+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "9c4238bc14d9",
-   "title": "Необходимо перенести изображение девушки на поверхность мелальона.",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532477/neobhodimo-perenesti-izobrajenie-devushki-na-poverhnost-melalona.html",
-   "date": "2026-12-14T18:44:16+00:00",
-   "fit": 57,
-   "price": 9000,
-   "hours": 6,
-   "budget": "",
-   "why": "Логотип / фирменный стиль: совпало «лого». Бюджет не указан — цена по ставке, ~6 ч"
-  },
-  {
-   "id": "dc32d9f5785e",
-   "title": "Улучшение качества видео",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532463/uluchshenie-kachestva-video-.html",
-   "date": "2026-12-14T15:10:49+00:00",
-   "fit": 57,
-   "price": 9000,
-   "hours": 6,
-   "budget": "",
-   "why": "Логотип / фирменный стиль: совпало «лого». Бюджет не указан — цена по ставке, ~6 ч"
-  },
-  {
-   "id": "e168ce7f65bd",
-   "title": "Требуется грамотный АВИТОЛОГ (Бюджет: 5 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532460/trebuetsya-gramotnyiy-avitolog.html",
-   "date": "2026-12-14T14:59:32+00:00",
-   "fit": 57,
-   "price": 5000,
-   "hours": 12,
-   "budget": "5 000 ₽",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~5 000 ₽"
-  },
-  {
-   "id": "f7b54e04ea3d",
-   "title": "Нужен SEO-специалист Google USA / UK",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532454/nujen-seo-spetsialist-google-usa---uk.html",
-   "date": "2026-12-14T14:23:05+00:00",
-   "fit": 57,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
   }
  ]
 }
