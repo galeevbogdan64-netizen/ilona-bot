@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-30T11:14:24.241880+00:00",
+ "updated": "2026-12-30T22:55:49.264601+00:00",
  "orders": [
+  {
+   "id": "5bda7e739291",
+   "title": "Сбор статистики по играм через API, дашборд и аналитика с ИИ (Бюджет: 20 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533860/sbor-statistiki-po-igram-cherez-api-dashbord-i-analitika-s-ii.html",
+   "date": "2026-12-30T19:35:04+00:00",
+   "fit": 67,
+   "price": 19000,
+   "hours": 8,
+   "budget": "20 000 ₽",
+   "why": "Парсер / автоматизация: совпало «api». Бюджет клиента ~20 000 ₽"
+  },
+  {
+   "id": "9f548c27d896",
+   "title": "Настройка и запуск Telegram-бота (Marzban / 3X - UI) под ключ на моих VPS + CrystalPay",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533848/nastroyka-i-zapusk-telegram-bota-marzban---3x---ui-pod-klyuch-na-moih-vps--crystalpay.html",
+   "date": "2026-12-30T12:22:35+00:00",
+   "fit": 67,
+   "price": 21000,
+   "hours": 14,
+   "budget": "",
+   "why": "Telegram-бот: совпало «telegram-бот». Бюджет не указан — цена по ставке, ~14 ч"
+  },
+  {
+   "id": "a1d1e132c3f3",
+   "title": "Сайт для создания и печати листов с заданиями для детей",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533864/sayt-dlya-sozdaniya-i-pechati-listov-s-zadaniyami-dlya-detey.html",
+   "date": "2026-12-30T19:34:53+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "3db5d21106d4",
+   "title": "Разработка сайта-визитки для компании",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533857/razrabotka-sayta-vizitki-dlya-kompanii.html",
+   "date": "2026-12-30T15:16:33+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "4db35cff4b0c",
+   "title": "Подключение на сайте форму обратной связи через Yandex Cloud Functions. (Бюджет: 3 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533850/podklyuchenie-na-sayte-formu-obratnoy-svyazi-cherez-yandex-cloud-functions.html",
+   "date": "2026-12-30T12:58:09+00:00",
+   "fit": 67,
+   "price": 3000,
+   "hours": 12,
+   "budget": "3 000 ₽",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~3 000 ₽"
+  },
+  {
+   "id": "4656ff568b01",
+   "title": "Создание проморолика",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533868/sozdanie-promorolika.html",
+   "date": "2026-12-30T19:36:17+00:00",
+   "fit": 57,
+   "price": 60000,
+   "hours": 40,
+   "budget": "",
+   "why": "Приложение: совпало «приложение». Бюджет не указан — цена по ставке, ~40 ч"
+  },
   {
    "id": "417517480bc6",
    "title": "Внести правки на сайт (Бюджет: 3 000 ₽)",
@@ -2328,78 +2400,6 @@
    "hours": 12,
    "budget": "",
    "why": "Сайт / лендинг: совпало «wordpress, сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "1a5e2b07170b",
-   "title": "Курсовой проект: программа учёта успеваемости студентов (Python) + ПЗ 30 стр.",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532672/kursovoy-proekt-programma-uchta-uspevaemosti-studentov-python--pz-30-str.html",
-   "date": "2026-12-16T12:48:10+00:00",
-   "fit": 79,
-   "price": 12000,
-   "hours": 8,
-   "budget": "",
-   "why": "Парсер / автоматизация: совпало «python, интеграц». Бюджет не указан — цена по ставке, ~8 ч"
-  },
-  {
-   "id": "6c6f1639cf12",
-   "title": "Разработка мобильного приложения для клиента и технического веб-кабинета для команды PHD",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532692/razrabotka-mobilnogo-prilojeniya-dlya-klienta-i-tehnicheskogo-veb-kabineta-dlya-komandyi-phd.html",
-   "date": "2026-12-16T15:58:32+00:00",
-   "fit": 67,
-   "price": 60000,
-   "hours": 40,
-   "budget": "",
-   "why": "Приложение: совпало «мобильн». Бюджет не указан — цена по ставке, ~40 ч"
-  },
-  {
-   "id": "7df741bb2c11",
-   "title": "Ищу IT-специалиста для создания сети SEO-сайтов с помощью Claude AI",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532673/ischu-it-spetsialista-dlya-sozdaniya-seti-seo-saytov-s-pomoschyu-claude-ai.html",
-   "date": "2026-12-16T13:20:30+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "2d0c6393a586",
-   "title": "Нужно продвинуть сайт в яндекс или в google (Бюджет: 5 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532702/nujno-prodvinut-sayt-v-yandeks-ili-v-google.html",
-   "date": "2026-12-16T19:54:12+00:00",
-   "fit": 67,
-   "price": 5000,
-   "hours": 12,
-   "budget": "5 000 ₽",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~5 000 ₽"
-  },
-  {
-   "id": "c40111ff7fd1",
-   "title": "Тайный покупатель (Бюджет: 200 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532711/taynyiy-pokupatel.html",
-   "date": "2026-12-16T21:10:48+00:00",
-   "fit": 57,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "2e65f133ae40",
-   "title": "Разработать логотип для кафе",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532662/razrabotat-logotip-dlya-kafe.html",
-   "date": "2026-12-16T11:46:01+00:00",
-   "fit": 89,
-   "price": 9000,
-   "hours": 6,
-   "budget": "",
-   "why": "Логотип / фирменный стиль: совпало «лого, логотип». Бюджет не указан — цена по ставке, ~6 ч"
   }
  ]
 }
