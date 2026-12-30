@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-30T03:34:28.647794+00:00",
+ "updated": "2026-12-30T11:14:24.241880+00:00",
  "orders": [
+  {
+   "id": "417517480bc6",
+   "title": "Внести правки на сайт (Бюджет: 3 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533842/vnesti-pravki-na-sayt.html",
+   "date": "2026-12-30T10:00:05+00:00",
+   "fit": 67,
+   "price": 3000,
+   "hours": 12,
+   "budget": "3 000 ₽",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~3 000 ₽"
+  },
+  {
+   "id": "f5a9d6d9d392",
+   "title": "Подготовить и отправить в налоговую документы о переходе с УСН 6% доходы на доходы - расходы",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533834/podgotovit-i-otpravit-v-nalogovuyu-dokumentyi-o-perehode-s-usn-6-dohodyi-na-dohodyi---rashodyi-.html",
+   "date": "2026-12-30T07:33:29+00:00",
+   "fit": 67,
+   "price": 9000,
+   "hours": 6,
+   "budget": "",
+   "why": "Логотип / фирменный стиль: совпало «лого». Бюджет не указан — цена по ставке, ~6 ч"
+  },
+  {
+   "id": "9b91a66fbadd",
+   "title": "Написание сайта на основе ии поиска",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533826/napisanie-sayta-na-osnove-ii-poiska.html",
+   "date": "2026-12-30T05:42:29+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "1f4e172bd0b8",
+   "title": "Удаление ненужных сообщений в восстановленном архиве переписок ВК",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533845/udalenie-nenujnyih-soobscheniy-v-vosstanovlennom-arhive-perepisok-vk.html",
+   "date": "2026-12-30T11:08:19+00:00",
+   "fit": 57,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «html». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "01e30c030af7",
+   "title": "Удаление сообщений из архива переписки ВК",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533829/udalenie-soobscheniy-iz-arhiva-perepiski-vk.html",
+   "date": "2026-12-30T06:32:50+00:00",
+   "fit": 57,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «html». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "abd953cb1ca0",
+   "title": "ИИ-система для анализа тендеров, подготовки заявок и поиска победителей",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533812/ii-sistema-dlya-analiza-tenderov-podgotovki-zayavok-i-poiska-pobediteley.html",
+   "date": "2026-12-30T04:52:27+00:00",
+   "fit": 57,
+   "price": 12000,
+   "hours": 8,
+   "budget": "",
+   "why": "Парсер / автоматизация: совпало «автоматизац». Бюджет не указан — цена по ставке, ~8 ч"
+  },
+  {
+   "id": "5498c340c658",
+   "title": "Сделать отзыв (Бюджет: 100 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533827/sdelat-otzyiv.html",
+   "date": "2026-12-30T06:14:01+00:00",
+   "fit": 57,
+   "price": 60000,
+   "hours": 40,
+   "budget": "",
+   "why": "Приложение: совпало «приложение». Бюджет не указан — цена по ставке, ~40 ч"
+  },
+  {
+   "id": "7b1652ebeaf7",
+   "title": "подготовка (доработка) презентаций к научно-исследовательским работам, ВКР (Бюджет: 7 500 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533820/podgotovka-dorabotka-prezentatsiy-k-nauchno-issledovatelskim-rabotam-vkr.html",
+   "date": "2026-12-30T04:55:05+00:00",
+   "fit": 57,
+   "price": 7000,
+   "hours": 12,
+   "budget": "7 500 ₽",
+   "why": "Сайт / лендинг: совпало «верстк». Бюджет клиента ~7 500 ₽"
+  },
   {
    "id": "68fcb33f1182",
    "title": "Сайт-витрина / каталог бренда уходовой косметики на Tilda (Zero Block + Потоки)",
@@ -2304,102 +2400,6 @@
    "hours": 6,
    "budget": "",
    "why": "Логотип / фирменный стиль: совпало «лого, логотип». Бюджет не указан — цена по ставке, ~6 ч"
-  },
-  {
-   "id": "6bdf342ef3b9",
-   "title": "Сбрать лендинг «под ключ» на Tilda по готовому прототипу и текстам",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532643/sbrat-lending-pod-klyuch-na-tilda-po-gotovomu-prototipu-i-tekstam.html",
-   "date": "2026-12-16T10:06:45+00:00",
-   "fit": 89,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «tilda, лендинг». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "797ec41cfa10",
-   "title": "Нужно на модели step нанести текстуру, есть образец.",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532632/nujno-na-modeli-step-nanesti-teksturu-est-obrazets.html",
-   "date": "2026-12-16T08:29:33+00:00",
-   "fit": 69,
-   "price": 9000,
-   "hours": 6,
-   "budget": "",
-   "why": "Логотип / фирменный стиль: совпало «лого, логотип». Бюджет не указан — цена по ставке, ~6 ч"
-  },
-  {
-   "id": "7ee9cbec43ec",
-   "title": "Оформление и реализация сайта просветительского проект",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532624/oformlenie-i-realizatsiya-sayta-prosvetitelskogo-proekt.html",
-   "date": "2026-12-16T07:03:57+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "1f9c699b505b",
-   "title": "Разработка B2B-сайта",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532639/razrabotka-b2b-sayta.html",
-   "date": "2026-12-16T09:29:53+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "88b0c93b7320",
-   "title": "Необходимы услуги по продвижению сайта медицинской тематики",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532630/neobhodimyi-uslugi-po-prodvijeniyu-sayta-meditsinskoy-tematiki.html",
-   "date": "2026-12-16T08:06:39+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "d3331f8977b4",
-   "title": "Нативная интеграция Telegram-бота (Таро/психология) в тематический канал",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532611/nativnaya-integratsiya-telegram-bota-taro-psihologiya-v-tematicheskiy-kanal.html",
-   "date": "2026-12-16T06:08:20+00:00",
-   "fit": 67,
-   "price": 21000,
-   "hours": 14,
-   "budget": "",
-   "why": "Telegram-бот: совпало «telegram-бот». Бюджет не указан — цена по ставке, ~14 ч"
-  },
-  {
-   "id": "03897273eec5",
-   "title": "Автоматизация игры",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532617/avtomatizatsiya-igryi.html",
-   "date": "2026-12-16T06:07:28+00:00",
-   "fit": 67,
-   "price": 12000,
-   "hours": 8,
-   "budget": "",
-   "why": "Парсер / автоматизация: совпало «автоматизац». Бюджет не указан — цена по ставке, ~8 ч"
-  },
-  {
-   "id": "c9c23a72d225",
-   "title": "Интеграция amoCRM с ИИ через API и МСР",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532501/integratsiya-amocrm-s-ii-cherez-api-i-msr.html",
-   "date": "2026-12-15T06:17:01+00:00",
-   "fit": 97,
-   "price": 12000,
-   "hours": 8,
-   "budget": "",
-   "why": "Парсер / автоматизация: совпало «api, python, автоматизац, интеграц». Бюджет не указан — цена по ставке, ~8 ч"
   }
  ]
 }
