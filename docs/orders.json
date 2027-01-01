@@ -1,6 +1,54 @@
 {
- "updated": "2027-01-01T09:20:46.538522+00:00",
+ "updated": "2027-01-01T17:41:47.402594+00:00",
  "orders": [
+  {
+   "id": "65ec92ff7ecf",
+   "title": "Разовое привлечение 1 клиента на разработку сайта — 20% от оплаченного заказа",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533887/razovoe-privlechenie-1-klienta-na-razrabotku-sayta--20-ot-oplachennogo-zakaza.html",
+   "date": "2027-01-01T07:07:28+00:00",
+   "fit": 79,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «интернет-магазин, сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "a510c7d7c84b",
+   "title": "Нужен парсинг и наполнение групп и сайта товарами и услугами",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533875/nujen-parsing-i-napolnenie-grupp-i-sayta-tovarami-i-uslugami.html",
+   "date": "2026-12-31T14:43:26+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "98ea6aeab59e",
+   "title": "Сделать игру (Бюджет: 10 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533869/sdelat-igru.html",
+   "date": "2026-12-31T06:04:13+00:00",
+   "fit": 57,
+   "price": 9500,
+   "hours": 8,
+   "budget": "10 000 ₽",
+   "why": "Парсер / автоматизация: совпало «скрипт». Бюджет клиента ~10 000 ₽"
+  },
+  {
+   "id": "edc8b51d4dcf",
+   "title": "порт на нинтено 1 Mad Max - Avalanche (Бюджет: 40 000 ₽)",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533890/port-na-ninteno-1-mad-max---avalanche.html",
+   "date": "2027-01-01T06:47:05+00:00",
+   "fit": 57,
+   "price": 38000,
+   "hours": 40,
+   "budget": "40 000 ₽",
+   "why": "Приложение: совпало «ios». Бюджет клиента ~40 000 ₽"
+  },
   {
    "id": "5bda7e739291",
    "title": "Сбор статистики по играм через API, дашборд и аналитика с ИИ (Бюджет: 20 000 ₽)",
@@ -2352,54 +2400,6 @@
    "hours": 8,
    "budget": "",
    "why": "Парсер / автоматизация: совпало «автоматизац». Бюджет не указан — цена по ставке, ~8 ч"
-  },
-  {
-   "id": "8cc831c0ae4a",
-   "title": "Проект тёплого ангара 12×24×6 м (КМ + КМД + фундамент), Новокузнецк",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532764/proekt-tplogo-angara-12246-m-km--kmd--fundament-novokuznetsk.html",
-   "date": "2026-12-17T11:52:02+00:00",
-   "fit": 67,
-   "price": 9000,
-   "hours": 6,
-   "budget": "",
-   "why": "Логотип / фирменный стиль: совпало «лого». Бюджет не указан — цена по ставке, ~6 ч"
-  },
-  {
-   "id": "c0336f1069f1",
-   "title": "проверить удобство использования приложения его основные функции и выявить возможные ошибки в работе",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532783/proverit-udobstvo-ispolzovaniya-prilojeniya-ego-osnovnyie-funktsii-i-vyiyavit-vozmojnyie-oshibki-v-rabote.html",
-   "date": "2026-12-17T14:51:48+00:00",
-   "fit": 57,
-   "price": 60000,
-   "hours": 40,
-   "budget": "",
-   "why": "Приложение: совпало «приложение». Бюджет не указан — цена по ставке, ~40 ч"
-  },
-  {
-   "id": "8f5d4c4f2066",
-   "title": "Перевести логотип на AI и CDR формат",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532701/perevesti-logotip-na-ai-i-cdr-format-.html",
-   "date": "2026-12-16T19:53:57+00:00",
-   "fit": 89,
-   "price": 9000,
-   "hours": 6,
-   "budget": "",
-   "why": "Логотип / фирменный стиль: совпало «лого, логотип». Бюджет не указан — цена по ставке, ~6 ч"
-  },
-  {
-   "id": "6f7da4a9beba",
-   "title": "Сайт с книгами на WordPress (или другие cms)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532665/sayt-s-knigami-na-wordpress-ili-drugie-cms.html",
-   "date": "2026-12-16T11:53:04+00:00",
-   "fit": 89,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «wordpress, сайт». Бюджет не указан — цена по ставке, ~12 ч"
   }
  ]
 }
