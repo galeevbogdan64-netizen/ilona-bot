@@ -1,6 +1,30 @@
 {
- "updated": "2027-01-01T17:41:47.402594+00:00",
+ "updated": "2027-01-01T23:16:21.792185+00:00",
  "orders": [
+  {
+   "id": "4b79690c927e",
+   "title": "Скрипт на мортал комбат мобайл",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533919/skript-na-mortal-kombat-mobayl.html",
+   "date": "2027-01-01T21:55:13+00:00",
+   "fit": 67,
+   "price": 12000,
+   "hours": 8,
+   "budget": "",
+   "why": "Парсер / автоматизация: совпало «скрипт». Бюджет не указан — цена по ставке, ~8 ч"
+  },
+  {
+   "id": "b90a68588c14",
+   "title": "Дизайн платёжного сервиса в Figma: сайт и личный кабинет / Без портфолио не рассматриваем отклики",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533911/dizayn-platjnogo-servisa-v-figma-sayt-i-lichnyiy-kabinet---bez-portfolio-ne-rassmatrivaem-otkliki.html",
+   "date": "2027-01-01T19:13:59+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
   {
    "id": "65ec92ff7ecf",
    "title": "Разовое привлечение 1 клиента на разработку сайта — 20% от оплаченного заказа",
@@ -2371,30 +2395,6 @@
    "source": "FL.ru",
    "url": "https://www.fl.ru/projects/5532785/spetsialist-po-vnedreniyu-ii-i-avtomatizatsii-biznes-protsessov.html",
    "date": "2026-12-17T14:55:24+00:00",
-   "fit": 67,
-   "price": 12000,
-   "hours": 8,
-   "budget": "",
-   "why": "Парсер / автоматизация: совпало «автоматизац». Бюджет не указан — цена по ставке, ~8 ч"
-  },
-  {
-   "id": "b0642e477bdb",
-   "title": "SEO-продвижение сайта кровельных работ",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532778/seo-prodvijenie-sayta-krovelnyih-rabot-.html",
-   "date": "2026-12-17T13:52:22+00:00",
-   "fit": 67,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "8f7acd322eb6",
-   "title": "Разработка ПО для автоматизации продвижения музыки в TikTok",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532766/razrabotka-po-dlya-avtomatizatsii-prodvijeniya-muzyiki-v-tiktok.html",
-   "date": "2026-12-17T12:31:17+00:00",
    "fit": 67,
    "price": 12000,
    "hours": 8,
