@@ -1,6 +1,66 @@
 {
- "updated": "2027-01-02T10:48:29.838335+00:00",
+ "updated": "2027-01-02T17:15:31.792900+00:00",
  "orders": [
+  {
+   "id": "a563efb75990",
+   "title": "Разработка приложения для тренировок с подпиской под iOS и Android с нуля",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533942/razrabotka-prilojeniya-dlya-trenirovok-s-podpiskoy-pod-ios-i-android-s-nulya.html",
+   "date": "2027-01-02T11:50:38+00:00",
+   "fit": 97,
+   "price": 60000,
+   "hours": 40,
+   "budget": "",
+   "why": "Приложение: совпало «android, ios, мобильн». Бюджет не указан — цена по ставке, ~40 ч"
+  },
+  {
+   "id": "4c7172c1c884",
+   "title": "Разработать общую визуальную концепцию и дизайн-систему для бренда (название/логотип есть )",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533945/razrabotat-obschuyu-vizualnuyu-kontseptsiyu-i-dizayn-sistemu-dlya-brenda-nazvanie-logotip-est--.html",
+   "date": "2027-01-02T12:37:56+00:00",
+   "fit": 89,
+   "price": 9000,
+   "hours": 6,
+   "budget": "",
+   "why": "Логотип / фирменный стиль: совпало «лого, логотип». Бюджет не указан — цена по ставке, ~6 ч"
+  },
+  {
+   "id": "e2fcd657c298",
+   "title": "-goofish-monitor",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533929/-goofish-monitor.html",
+   "date": "2027-01-02T06:59:37+00:00",
+   "fit": 69,
+   "price": 21000,
+   "hours": 14,
+   "budget": "",
+   "why": "Telegram-бот: совпало «бот в телеграм, чат бот». Бюджет не указан — цена по ставке, ~14 ч"
+  },
+  {
+   "id": "49349870187d",
+   "title": "Создать бота который ждёт промо в телеграмм канале и применяет его на сайте по открытию кейсов",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533939/sozdat-bota-kotoryiy-jdt-promo-v-telegramm--kanale-i-primenyaet-ego-na-sayte-po-otkryitiyu-keysov.html",
+   "date": "2027-01-02T09:54:52+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
+  {
+   "id": "7bc37c579ff4",
+   "title": "Излечить от вируса сайты на Joomla 3, перевести на joomla 4",
+   "source": "FL.ru",
+   "url": "https://www.fl.ru/projects/5533937/izlechit-ot-virusa-saytyi-na-joomla-3-perevesti-na-joomla-4.html",
+   "date": "2027-01-02T08:17:21+00:00",
+   "fit": 67,
+   "price": 18000,
+   "hours": 12,
+   "budget": "",
+   "why": "Сайт / лендинг: совпало «сайт». Бюджет не указан — цена по ставке, ~12 ч"
+  },
   {
    "id": "4b79690c927e",
    "title": "Скрипт на мортал комбат мобайл",
@@ -2340,66 +2400,6 @@
    "hours": 12,
    "budget": "",
    "why": "Сайт / лендинг: совпало «tilda, лендинг». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "90a89c0678b7",
-   "title": "Требуется сео специалист для сайта",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532757/trebuetsya--seo-spetsialist-dlya-sayta.html",
-   "date": "2026-12-17T11:13:43+00:00",
-   "fit": 79,
-   "price": 18000,
-   "hours": 12,
-   "budget": "",
-   "why": "Сайт / лендинг: совпало «интернет-магазин, сайт». Бюджет не указан — цена по ставке, ~12 ч"
-  },
-  {
-   "id": "f889dc737666",
-   "title": "Наполнение сайта (Бюджет: 4 500 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532751/napolnenie-sayta.html",
-   "date": "2026-12-17T10:54:44+00:00",
-   "fit": 79,
-   "price": 4500,
-   "hours": 12,
-   "budget": "4 500 ₽",
-   "why": "Сайт / лендинг: совпало «wordpress, сайт». Бюджет клиента ~4 500 ₽"
-  },
-  {
-   "id": "7381cfd8ae54",
-   "title": "Поиск товарных знаков на фото, видео и сайтах с устранением несоответствий. (Бюджет: 3 000 ₽)",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532774/poisk-tovarnyih-znakov-na-foto-video-i-saytah-s-ustraneniem-nesootvetstviy.html",
-   "date": "2026-12-17T13:36:09+00:00",
-   "fit": 67,
-   "price": 3000,
-   "hours": 12,
-   "budget": "3 000 ₽",
-   "why": "Сайт / лендинг: совпало «сайт». Бюджет клиента ~3 000 ₽"
-  },
-  {
-   "id": "c2b2e021fa93",
-   "title": "Парсинг резюме",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532755/parsing-rezyume.html",
-   "date": "2026-12-17T11:07:40+00:00",
-   "fit": 67,
-   "price": 12000,
-   "hours": 8,
-   "budget": "",
-   "why": "Парсер / автоматизация: совпало «парсинг». Бюджет не указан — цена по ставке, ~8 ч"
-  },
-  {
-   "id": "f2ce120b8321",
-   "title": "Специалист по внедрению ИИ и автоматизации бизнес-процессов",
-   "source": "FL.ru",
-   "url": "https://www.fl.ru/projects/5532785/spetsialist-po-vnedreniyu-ii-i-avtomatizatsii-biznes-protsessov.html",
-   "date": "2026-12-17T14:55:24+00:00",
-   "fit": 67,
-   "price": 12000,
-   "hours": 8,
-   "budget": "",
-   "why": "Парсер / автоматизация: совпало «автоматизац». Бюджет не указан — цена по ставке, ~8 ч"
   }
  ]
 }
